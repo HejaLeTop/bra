@@ -14,6 +14,7 @@ Aucune bibliothèque à installer.
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import unicodedata
@@ -455,6 +456,24 @@ def complet():
     return len(massifs) == len(MASSIFS) and min(m["jour"] for m in massifs) > heure_paris().date().isoformat()
 
 
+def site_modifie():
+    """Vrai si le site a changé dans le dépôt pendant la surveillance : on récupère cette version pour la publier."""
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return False
+
+    def git(*args):
+        return subprocess.run(["git", *args], check=True, timeout=60, capture_output=True, text=True).stdout.strip()
+    try:
+        git("fetch", "-q", "origin", "main")
+        if git("rev-parse", "HEAD") == git("rev-parse", "FETCH_HEAD"):
+            return False
+        git("merge", "--ff-only", "-q", "FETCH_HEAD")
+        return True
+    except (OSError, subprocess.SubprocessError) as e:
+        print(f"::warning::Version du dépôt non vérifiée : {e}")
+        return False
+
+
 def veiller():
     """Attend les parutions de l'après-midi. S'arrête dès qu'il y a du nouveau, pour le mettre en ligne,
     puis demande à GitHub un nouveau passage (« suite ») tant qu'il manque des bulletins."""
@@ -467,7 +486,11 @@ def veiller():
         attente = (15 * 60 + 35 - paris.hour * 60 - paris.minute) * 60
         if en_cours() and not demande and attente > 0:
             print(f"Première parution attendue vers 15 h 45 : pause de {attente // 60} min.")
-            time.sleep(attente)
+            fin = time.monotonic() + attente
+            while not demande and (reste := fin - time.monotonic()) > 0:
+                time.sleep(min(300, reste))
+                demande = site_modifie()
+        demande = demande or site_modifie()
         code, change = mise_a_jour(demande)
         if demande or change or complet() or not en_cours() or time.monotonic() - depart > 4 * 3600:
             break

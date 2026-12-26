@@ -24,6 +24,8 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 - **Stations** : `site/stations.json`. Pour chaque station : massif, altitudes du domaine (`bas`, `haut`), position GPS (`lat`, `lon`), lien. Facultatif : `"webcam"` et `"plan"`, des adresses qui font apparaître les boutons Webcams et Plan des pistes. `"webcams": true` signale que `lien` mène déjà aux webcams.
 - **Ouverture et neige du jour** : flux public de SkiRadar, lu en direct par le navigateur du visiteur. Garder la mention et le lien vers skiradar.fr. Les dates de saison sont dans `stations.json` (`saison`), à refaire chaque automne.
 - **Cartes des massifs** : relief ombré de l'IGN, chargé par le navigateur du visiteur. S'il ne répond pas, la carte reste lisible sans relief.
+- **Page laissée ouverte** : au retour sur la page, les données sont relues et la date est recalculée.
+- **Dépôt pendant la surveillance** : le script voit la nouvelle version sous 5 minutes et la met en ligne.
 - **Page station** : météo d'Open-Meteo, gratuite tant que le site n'a ni publicité ni abonnement. Fonds de carte de l'IGN, pistes d'OpenSnowMap : garder les mentions affichées sur la carte. `leaflet.js` et `leaflet.css` (Leaflet 1.9.4, licence BSD) affichent la carte.
 - **Neige des 3 jours** : le BRA mesure par tranches de 24 h, de 7 h à 7 h. Pour une sortie le jeudi, le site additionne lundi, mardi et mercredi, soit la neige tombée jusqu'au jeudi 7 h.
 - **Horaires** : lignes `cron` de `.github/workflows/bulletins.yml`, en heure UTC. GitHub peut les retarder ou en sauter : un seul départ entre midi et 21 h 30 suffit, le script surveille ensuite les parutions toutes les 5 minutes jusqu'au dernier bulletin.
