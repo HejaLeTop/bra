@@ -24,6 +24,7 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 - **Stations** : `site/stations.json`. Pour chaque station : massif, altitudes du domaine (`bas`, `haut`), position GPS (`lat`, `lon`), lien. Facultatif : `"webcam"` et `"plan"`, des adresses qui font apparaître les boutons Webcams et Plan des pistes. `"webcams": true` signale que `lien` mène déjà aux webcams.
 - **Ouverture et neige du jour** : flux public de SkiRadar, lu en direct par le navigateur du visiteur. Garder la mention et le lien vers skiradar.fr. Les dates de saison sont dans `stations.json` (`saison`), à refaire chaque automne.
 - **Cartes des massifs** : relief ombré de l'IGN, chargé par le navigateur du visiteur. S'il ne répond pas, la carte reste lisible sans relief.
+- **Alerte neige** : une notification par soir au plus, par ntfy.sh, si un massif a reçu 30 cm ou plus en 72 h avec un risque de 3 ou moins (`ALERTE_NEIGE`, `ALERTE_RISQUE`). Le nom du sujet est le secret GitHub `NTFY_SUJET` ; sans lui, rien n'est envoyé. Essai : Actions, Run workflow, « Envoyer une notification d'essai ».
 - **Hors connexion** : `site/sw.js` garde une copie du site, des derniers bulletins et des PDF déjà ouverts. Le réseau passe toujours en premier.
 - **Bulletins du jour gardés** : `veille` dans `data.json`. La page bascule sur demain quand la moitié des bulletins est parue, chaîne par chaîne.
 - **Évolution sur 7 jours** : `histo` dans `data.json` (risque, neige au sol). Les jours manquants sont relus dans l'archive de data.gouv.fr à chaque dépôt ou lancement manuel.
