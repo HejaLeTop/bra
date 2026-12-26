@@ -9,7 +9,7 @@ La note est une formule personnelle. Elle ne valide jamais une pente : lire le b
 1. **Dépôt GitHub** : nouveau dépôt **public** nommé `bra`, avec `main` comme branche principale.
 2. **Page** : Settings > Pages > Build and deployment > Source : **GitHub Actions**.
 3. **Fichiers** : déposer `README.md`, `scripts` et `site` à la racine (Add file > Upload files).
-4. **Automatisme** : Add file > Create new file, nommer le fichier `.github/workflows/maj.yml`, y coller le contenu de `maj.yml`, puis valider. La première mise à jour démarre aussitôt.
+4. **Automatisme** : Add file > Create new file, nommer le fichier `.github/workflows/bulletins.yml`, y coller le contenu de `bulletins.yml`, puis valider. La première mise à jour démarre aussitôt.
 5. **Contrôle** : onglet Actions, la ligne doit passer au vert. La page est à l'adresse `https://PSEUDO.github.io/bra/`.
 
 Aucune clé n'est nécessaire : les bulletins de Météo-France sont lus par l'intermédiaire de Camptocamp.org, une association. Leur service peut changer : les prévenir de cet usage et garder la mention en bas de page.
@@ -20,10 +20,12 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 
 ## Modifier
 
-- **Note** : niveaux prêts à l'emploi dans `PRE` (0 ignoré à 3 beaucoup), poids de chaque niveau dans `PTS`, seuils dans `PLEIN` et `val`, dans `site/index.html`. Chaque visiteur peut régler le sien sur la page ; son réglage reste sur son appareil.
-- **Stations** : `site/stations.json`. Pour chaque station : massif, altitudes du domaine (`bas`, `haut`), lien, position sur la carte. Mettre `"webcams": true` quand le lien mène aux webcams ; sinon le lien s'affiche « Site ».
+- **Note** : niveaux de départ dans `L` (0 ignoré à 3 beaucoup), poids de chaque niveau dans `PTS`, seuils dans `PLEIN` et `val`, dans `site/index.html`. Chaque visiteur peut régler le sien ; tout revient au réglage de départ à la visite suivante.
+- **Stations** : `site/stations.json`. Pour chaque station : massif, altitudes du domaine (`bas`, `haut`), position GPS (`lat`, `lon`), lien. Facultatif : `"webcam"` et `"plan"`, des adresses qui font apparaître les boutons Webcams et Plan des pistes. `"webcams": true` signale que `lien` mène déjà aux webcams.
+- **Page station** : météo d'Open-Meteo, gratuite tant que le site n'a ni publicité ni abonnement. Fonds de carte de l'IGN, pistes d'OpenSnowMap : garder les mentions affichées sur la carte. `leaflet.js` et `leaflet.css` (Leaflet 1.9.4, licence BSD) affichent la carte.
 - **Neige des 3 jours** : le BRA mesure par tranches de 24 h, de 7 h à 7 h. Pour une sortie le jeudi, le site additionne lundi, mardi et mercredi, soit la neige tombée jusqu'au jeudi 7 h.
-- **Horaires** : lignes `cron` de `.github/workflows/maj.yml`, en heure UTC.
+- **Horaires** : lignes `cron` de `.github/workflows/bulletins.yml`, en heure UTC. GitHub peut les retarder ou en sauter : un seul départ entre midi et 21 h 30 suffit, le script surveille ensuite les parutions toutes les 5 minutes jusqu'au dernier bulletin.
+- **Version de test** : `site/test/index.html`, à l'adresse `/bra/test/`. Elle lit les mêmes données que la page principale.
 
 - **BRA en PDF** : ouvert à tous les visiteurs, sans compte ni clé. Avec la clé, le script copie les PDF officiels dans la page ; sinon le bouton ouvre le PDF relayé par Camptocamp.
 - **Carte** : contours officiels des massifs dans `site/carte.json`.
@@ -35,7 +37,7 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 | Aucune source de bulletins ne répond | Attendre le passage suivant ; si cela dure, ajouter une clé Météo-France |
 | Météo-France refuse la clé (401 ou 403) | Générer une nouvelle clé, ou supprimer le secret |
 | Échec à « Mettre la page en ligne » | Refaire l'étape 2 puis relancer |
-| Plus aucun lancement automatique | Onglet Actions, réactiver le workflow |
+| Plus aucun lancement automatique | Onglet Actions, « Run workflow » pour un passage immédiat. En novembre, réactiver le workflow si GitHub l'a coupé pendant l'été |
 
 ## Sources
 

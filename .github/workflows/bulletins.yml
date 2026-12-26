@@ -2,17 +2,22 @@ name: Mise à jour BRA
 
 on:
   schedule:
-    # Heures en UTC. Couvre 15 h - 21 h à Paris, en heure d'hiver comme d'été.
-    - cron: "7,22,37,52 13-19 * 1-5,11,12 *"
-    # Rattrapage du matin, si un bulletin a été corrigé
-    - cron: "17 5 * 1-5,11,12 *"
+    # Heures en UTC. GitHub en retarde ou en saute : un seul départ suffit,
+    # le script surveille ensuite les parutions jusqu'au dernier bulletin.
+    - cron: "7 4-20 * 1-5,11,12 *"
     # Contrôle des liens, le lundi
     - cron: "41 8 * 1-5,11,12 1"
   workflow_dispatch:
+    inputs:
+      suite:
+        description: "Réservé au script (laisser décoché)"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
 permissions:
+  actions: write
   contents: write
   pages: write
   id-token: write
@@ -24,7 +29,7 @@ concurrency:
 jobs:
   maj:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 330
     environment:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
@@ -34,9 +39,10 @@ jobs:
           ref: main
       - name: Lire les bulletins
         id: bra
-        run: python3 scripts/maj_bra.py
+        run: python3 -u scripts/maj_bra.py --veille
         env:
           METEOFRANCE_API_KEY: ${{ secrets.METEOFRANCE_API_KEY }}
+          SUITE: ${{ inputs.suite }}
       - name: Enregistrer les données
         if: steps.bra.outputs.change == 'oui'
         run: |
@@ -44,16 +50,22 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data.json
           git commit -m "Mise à jour des BRA"
+          git pull --rebase origin main
           git push
       - name: Préparer la page
-        if: steps.bra.outputs.change == 'oui' || github.event_name != 'schedule'
+        if: steps.bra.outputs.publier == 'oui'
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - name: Mettre la page en ligne
         id: pages
-        if: steps.bra.outputs.change == 'oui' || github.event_name != 'schedule'
+        if: steps.bra.outputs.publier == 'oui'
         uses: actions/deploy-pages@v5
+      - name: Continuer la surveillance
+        if: ${{ !cancelled() && steps.bra.outputs.suite == 'oui' }}
+        run: gh workflow run bulletins.yml --repo "$GITHUB_REPOSITORY" --ref main -f suite=true
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Contrôler les liens des stations
         if: github.event.schedule == '41 8 * 1-5,11,12 1'
         timeout-minutes: 8

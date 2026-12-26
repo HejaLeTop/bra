@@ -3,6 +3,7 @@
 La note est calculée dans la page (site/index.html), selon le barème de chaque visiteur.
 
 Usage : python3 scripts/maj_bra.py            mise à jour
+        python3 scripts/maj_bra.py --veille   surveille les parutions (utilisé par GitHub)
         python3 scripts/maj_bra.py --liens    contrôle des liens des stations
 Sources, par ordre de priorité (la suivante sert si la précédente est en panne) :
   1. API de Météo-France, si la variable d'environnement METEOFRANCE_API_KEY existe ;
@@ -437,9 +438,57 @@ def controler_liens():
     return 1 if casses else 0
 
 
+def sortie(nom):
+    """Transmet « nom=oui » aux étapes suivantes de GitHub Actions."""
+    if chemin := os.environ.get("GITHUB_OUTPUT"):
+        with open(chemin, "a", encoding="utf-8") as f:
+            f.write(f"{nom}=oui\n")
+
+
+def heure_paris():
+    return datetime.now(ZoneInfo("Europe/Paris"))
+
+
+def complet():
+    """Vrai quand tous les massifs ont leur bulletin du lendemain."""
+    massifs = json.loads((SITE / "data.json").read_text("utf-8"))["massifs"]
+    return len(massifs) == len(MASSIFS) and min(m["jour"] for m in massifs) > heure_paris().date().isoformat()
+
+
+def veiller():
+    """Attend les parutions de l'après-midi. S'arrête dès qu'il y a du nouveau, pour le mettre en ligne,
+    puis demande à GitHub un nouveau passage (« suite ») tant qu'il manque des bulletins."""
+    demande = os.environ.get("GITHUB_EVENT_NAME") == "push" or (
+        os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" and os.environ.get("SUITE") != "true")
+    en_cours = lambda: 12 * 60 <= (h := heure_paris()).hour * 60 + h.minute < 21 * 60 + 30
+    depart = time.monotonic()
+    while True:
+        paris = heure_paris()
+        attente = (15 * 60 + 35 - paris.hour * 60 - paris.minute) * 60
+        if en_cours() and not demande and attente > 0:
+            print(f"Première parution attendue vers 15 h 45 : pause de {attente // 60} min.")
+            time.sleep(attente)
+        code, change = mise_a_jour(demande)
+        if demande or change or complet() or not en_cours() or time.monotonic() - depart > 4 * 3600:
+            break
+        time.sleep(300)
+    if en_cours() and not complet():
+        print("Il manque des bulletins : un nouveau passage prend le relais.")
+        sortie("suite")
+        return 0  # une panne passagère ne doit pas couper la surveillance
+    return code
+
+
 def main():
     if "--liens" in sys.argv:
         return controler_liens()
+    if "--veille" in sys.argv:
+        return veiller()
+    return mise_a_jour(True)[0]
+
+
+def mise_a_jour(forcer=False):
+    """Un passage complet. Renvoie (code d'erreur, du nouveau ?). « forcer » republie même sans nouveauté."""
     cle = os.environ.get("METEOFRANCE_API_KEY", "").strip()
     fichier = SITE / "data.json"
     avant = json.loads(fichier.read_text("utf-8")) if fichier.exists() else {"massifs": []}
@@ -464,24 +513,23 @@ def main():
             print(f"::warning::{source} indisponible : {e}")
     else:
         print("::error::Aucune source de bulletins ne répond.")
-        return 1
+        return 1, False
     massifs = list(apres.values())
     if source == "Météo-France":
         # Les PDF sont copiés dans la page à chaque mise en ligne : les visiteurs n'ont pas besoin de clé
-        if massifs != avant["massifs"] or os.environ.get("GITHUB_EVENT_NAME") != "schedule":
+        if massifs != avant["massifs"] or forcer:
             massifs = [m | {"pdf": m["pdf"] if copier_pdf(m["code"], cle) else None} for m in massifs]
     else:
         massifs = [m | {"pdf": CAMPTOCAMP[0][1].format(m["code"])} if (m["pdf"] or "").startswith("pdf/") else m
                    for m in massifs]
-    if massifs != avant["massifs"]:
+    change = massifs != avant["massifs"]
+    if change:
         fichier.write_text(json.dumps({"source": source, "massifs": massifs}, ensure_ascii=False, indent=1), "utf-8")
-        print("Page à mettre à jour.")
-        if sortie := os.environ.get("GITHUB_OUTPUT"):
-            with open(sortie, "a", encoding="utf-8") as f:
-                f.write("change=oui\n")
-    else:
-        print("Aucun changement.")
-    return 0
+        sortie("change")
+    if change or forcer:
+        sortie("publier")
+    print("Page à mettre à jour." if change else "Aucun changement.")
+    return 0, change
 
 
 if __name__ == "__main__":
