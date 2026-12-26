@@ -13,10 +13,6 @@ on:
         description: "Réservé au script (laisser décoché)"
         type: boolean
         default: false
-      essai_alerte:
-        description: "Envoyer une notification d'essai"
-        type: boolean
-        default: false
   push:
     branches: [main]
 
@@ -47,7 +43,6 @@ jobs:
         env:
           METEOFRANCE_API_KEY: ${{ secrets.METEOFRANCE_API_KEY }}
           SUITE: ${{ inputs.suite }}
-          NTFY_SUJET: ${{ secrets.NTFY_SUJET }}
       - name: Enregistrer les données
         if: steps.bra.outputs.change == 'oui'
         run: |
@@ -82,12 +77,6 @@ jobs:
         uses: actions/deploy-pages@v5
         with:
           artifact_name: github-pages-2
-      - name: Envoyer l'alerte neige
-        if: ${{ !cancelled() && (steps.bra.outputs.alerte == 'oui' || inputs.essai_alerte) }}
-        continue-on-error: true
-        run: python3 scripts/maj_bra.py --alerte ${{ inputs.essai_alerte && '--essai' || '' }}
-        env:
-          NTFY_SUJET: ${{ secrets.NTFY_SUJET }}
       - name: Continuer la surveillance
         if: ${{ !cancelled() && steps.bra.outputs.suite == 'oui' }}
         run: gh workflow run bulletins.yml --repo "$GITHUB_REPOSITORY" --ref main -f suite=true

@@ -5,7 +5,6 @@ La note est calculée dans la page (site/index.html), selon le barème de chaque
 Usage : python3 scripts/maj_bra.py            mise à jour
         python3 scripts/maj_bra.py --veille   surveille les parutions (utilisé par GitHub)
         python3 scripts/maj_bra.py --liens    contrôle des liens des stations
-        python3 scripts/maj_bra.py --alerte   envoie la notification du soir (--essai : message de test)
 Sources, par ordre de priorité (la suivante sert si la précédente est en panne) :
   1. API de Météo-France, si la variable d'environnement METEOFRANCE_API_KEY existe ;
   2. bulletins de Météo-France relayés par Camptocamp.org, sans clé ;
@@ -56,12 +55,6 @@ CIEL = {0: 1, 1: 1, 2: .7, 3: .4, 4: .3, 6: .8, 7: .8, 32: 0, 38: 0, 51: .2, 53:
 SITUATIONS = {"1": "Neige fraîche", "2": "Neige soufflée", "3": "Couche fragile persistante",
               "4": "Neige humide", "5": "Avalanche de glissement", "6": "Enneigement insuffisant"}
 ORIENTATIONS = {"N": "N", "NE": "NE", "E": "E", "SE": "SE", "S": "S", "SW": "SO", "W": "O", "NW": "NO"}
-
-
-# Notification du soir, par ntfy.sh : au moins tant de neige en 72 h, et risque au plus égal à
-ALERTE_NEIGE, ALERTE_RISQUE = 30, 3
-NIVEAUX = {1: "faible", 2: "limité", 3: "marqué", 4: "fort", 5: "très fort"}
-JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 
 
 class HorsSaison(Exception):
@@ -470,60 +463,6 @@ def garder_veille(avant, apres, aujourdhui):
     return [anciens[m["code"]] | {"pdf": None} for m in apres if m["jour"] > aujourdhui and m["code"] in anciens]
 
 
-def massifs_alerte(massifs, jour):
-    """Massifs assez enneigés pour l'alerte, les plus enneigés d'abord."""
-    retenus = [m for m in massifs if m["jour"] == jour and m["risque"] and m["risque"] <= ALERTE_RISQUE
-               and m["neige72"] is not None and m["neige72"] >= ALERTE_NEIGE]
-    return sorted(retenus, key=lambda m: -m["neige72"])
-
-
-def alerte_a_envoyer(avant, massifs):
-    """Jour à annoncer, ou None. Une seule alerte par jour, quand tout est paru ou après 19 h."""
-    paris = heure_paris()
-    demain = (paris.date() + timedelta(days=1)).isoformat()
-    tout = len(massifs) == len(MASSIFS) and all(m["jour"] == demain for m in massifs)
-    if avant.get("alerte") == demain or not (tout or paris.hour >= 19) or not massifs_alerte(massifs, demain):
-        return None
-    return demain
-
-
-def message_alerte(massifs, jour):
-    retenus = massifs_alerte(massifs, jour)
-    lignes = [f"{m['nom']} : {m['neige72']} cm, risque {m['risque']} ({NIVEAUX[m['risque']]})" for m in retenus[:6]]
-    if len(retenus) > 6:
-        lignes.append(f"et {len(retenus) - 6} autres massifs")
-    if any(m["risque"] == 3 for m in retenus):
-        lignes.append("Risque 3 : un seul skieur peut déclencher une avalanche dans de nombreuses pentes.")
-    lignes.append("Lis le BRA avant de partir.")
-    return f"Neige fraîche pour {JOURS[date.fromisoformat(jour).weekday()]}", "\n".join(lignes)
-
-
-def alerter():
-    """Envoie la notification. Le nom du sujet ntfy est un secret GitHub : le dépôt est public."""
-    sujet = os.environ.get("NTFY_SUJET", "").strip()
-    if not sujet:
-        print("Alerte non configurée : secret NTFY_SUJET absent.")
-        return 0
-    donnees = json.loads((SITE / "data.json").read_text("utf-8"))
-    if "--essai" in sys.argv:
-        titre, texte = "Essai de l'alerte ski", "La notification fonctionne. Elle partira le soir quand un massif aura " \
-            f"reçu au moins {ALERTE_NEIGE} cm en 72 h, avec un risque de {ALERTE_RISQUE} ou moins."
-    else:
-        titre, texte = message_alerte(donnees["massifs"], donnees["alerte"])
-    corps = json.dumps({"topic": sujet, "title": titre, "message": texte, "tags": ["snowflake"],
-                        "click": "https://hejaletop.github.io/bra/#massifs"}).encode()
-    for essai in range(3):
-        try:
-            requete = urllib.request.Request("https://ntfy.sh", data=corps, headers={"User-Agent": identite()})
-            urllib.request.urlopen(requete, timeout=20).close()
-            print("Notification envoyée.")
-            return 0
-        except OSError as e:  # ne jamais écrire le nom du sujet dans le journal, qui est public
-            print(f"::warning::Notification refusée ({type(e).__name__} {getattr(e, 'code', '')})")
-            time.sleep(10 * (essai + 1))
-    return 1
-
-
 def controler_liens():
     casses = []
     for s in json.loads((SITE / "stations.json").read_text("utf-8")):
@@ -607,8 +546,6 @@ def veiller():
 def main():
     if "--liens" in sys.argv:
         return controler_liens()
-    if "--alerte" in sys.argv:
-        return alerter()
     if "--veille" in sys.argv:
         return veiller()
     return mise_a_jour(True)[0]
@@ -651,15 +588,11 @@ def mise_a_jour(forcer=False):
                    for m in massifs]
     veille = garder_veille(avant, massifs, heure_paris().date().isoformat())
     histo = completer_histo(avant.get("histo", {}), massifs, ouvrir if forcer else None)
-    alerte = alerte_a_envoyer(avant, massifs) if os.environ.get("NTFY_SUJET", "").strip() else None
-    change = bool(alerte) or massifs != avant["massifs"] or histo != avant.get("histo") or (bool(veille) and veille != avant.get("veille"))
+    change = massifs != avant["massifs"] or histo != avant.get("histo") or (bool(veille) and veille != avant.get("veille"))
     if change:
-        fichier.write_text(json.dumps({"source": source, "massifs": massifs, "veille": veille, "histo": histo,
-                                       "alerte": alerte or avant.get("alerte")},
+        fichier.write_text(json.dumps({"source": source, "massifs": massifs, "veille": veille, "histo": histo},
                                       ensure_ascii=False, indent=1), "utf-8")
         sortie("change")
-    if alerte:
-        sortie("alerte")
     if change or forcer:
         sortie("publier")
     print("Page à mettre à jour." if change else "Aucun changement.")
