@@ -256,12 +256,12 @@ def ouvrir(url):
         return rep.read()
 
 
-def index_archive(aujourdhui=None, lire=ouvrir):
+def index_archive(aujourdhui=None, lire=ouvrir, jours=2):
     """Dernier fichier publié par massif, parmi ceux d'hier et d'aujourd'hui : {code: (heure, adresse)}."""
     aujourdhui = aujourdhui or datetime.now(ZoneInfo("Europe/Paris")).date()
     codes = {cle_nom(nom): code for code, nom in MASSIFS.items()}
     index = {}
-    for jour in (aujourdhui - timedelta(days=1), aujourdhui):
+    for jour in (aujourdhui - timedelta(days=i) for i in range(jours - 1, -1, -1)):
         dossier = f"{ARCHIVE}{jour:%Y/%m/%d}/xml/"
         try:
             page = lire(dossier).decode("utf-8", "replace")
@@ -422,6 +422,47 @@ def mettre_a_jour(anciens, lire, verifier_pdf=pdf_en_ligne):
     return resultat, erreurs
 
 
+def completer_histo(histo, massifs, lire=ouvrir):
+    """Risque et hauteur de neige des 7 derniers jours : {massif: {jour: [risque, hauteur]}}.
+
+    Le bulletin en cours s'ajoute à chaque passage. Les jours manquants sont relus dans l'archive
+    de data.gouv.fr, publiée avec du retard : un jour encore absent sera cherché la fois suivante."""
+    fin = max(m["jour"] for m in massifs)
+    debut = (date.fromisoformat(fin) - timedelta(days=7)).isoformat()
+    neuf = {str(m["code"]): dict(histo.get(str(m["code"]), {})) for m in massifs}
+    for m in massifs:
+        neuf[str(m["code"])][m["jour"]] = [m["risque"], m["base"]]
+    for i in range(7, 0, -1):
+        jour = date.fromisoformat(fin) - timedelta(days=i)
+        manquants = [m["code"] for m in massifs if jour.isoformat() not in neuf[str(m["code"])]]
+        if not manquants or lire is None:
+            continue
+        try:
+            index = index_archive(jour - timedelta(days=1), lire, 1)
+        except (OSError, ValueError) as e:
+            print(f"Archive du {jour} indisponible : {e}")
+            break
+        for code in manquants:
+            if code in index:
+                try:
+                    time.sleep(.3)
+                    b = analyser(lire(index[code][1]), code)
+                    neuf[str(code)][b["jour"]] = [b["risque"], b["base"]]
+                except (HorsSaison, OSError, ValueError, ET.ParseError, AttributeError, TypeError) as e:
+                    print(f"Archive du {jour}, {MASSIFS[code]} : {e}")
+        print(f"Historique du {jour} : {len(manquants)} bulletins demandés, {len(index)} trouvés.")
+    return {c: {j: v for j, v in sorted(d.items()) if debut <= j <= fin} for c, d in neuf.items()}
+
+
+def garder_veille(avant, apres, aujourdhui):
+    """Bulletins valables aujourd'hui et déjà remplacés par celui de demain. La page s'en sert
+    tant que la moitié des bulletins de demain n'est pas parue. Vide le reste du temps."""
+    if min(m["jour"] for m in apres) > aujourdhui:
+        return []
+    anciens = {m["code"]: m for m in avant.get("veille", []) + avant["massifs"] if m["jour"] == aujourdhui}
+    return [anciens[m["code"]] | {"pdf": None} for m in apres if m["jour"] > aujourdhui and m["code"] in anciens]
+
+
 def controler_liens():
     casses = []
     for s in json.loads((SITE / "stations.json").read_text("utf-8")):
@@ -545,9 +586,12 @@ def mise_a_jour(forcer=False):
     else:
         massifs = [m | {"pdf": CAMPTOCAMP[0][1].format(m["code"])} if (m["pdf"] or "").startswith("pdf/") else m
                    for m in massifs]
-    change = massifs != avant["massifs"]
+    veille = garder_veille(avant, massifs, heure_paris().date().isoformat())
+    histo = completer_histo(avant.get("histo", {}), massifs, ouvrir if forcer else None)
+    change = massifs != avant["massifs"] or histo != avant.get("histo") or (bool(veille) and veille != avant.get("veille"))
     if change:
-        fichier.write_text(json.dumps({"source": source, "massifs": massifs}, ensure_ascii=False, indent=1), "utf-8")
+        fichier.write_text(json.dumps({"source": source, "massifs": massifs, "veille": veille, "histo": histo},
+                                      ensure_ascii=False, indent=1), "utf-8")
         sortie("change")
     if change or forcer:
         sortie("publier")

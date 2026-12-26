@@ -24,6 +24,9 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 - **Stations** : `site/stations.json`. Pour chaque station : massif, altitudes du domaine (`bas`, `haut`), position GPS (`lat`, `lon`), lien. Facultatif : `"webcam"` et `"plan"`, des adresses qui font apparaître les boutons Webcams et Plan des pistes. `"webcams": true` signale que `lien` mène déjà aux webcams.
 - **Ouverture et neige du jour** : flux public de SkiRadar, lu en direct par le navigateur du visiteur. Garder la mention et le lien vers skiradar.fr. Les dates de saison sont dans `stations.json` (`saison`), à refaire chaque automne.
 - **Cartes des massifs** : relief ombré de l'IGN, chargé par le navigateur du visiteur. S'il ne répond pas, la carte reste lisible sans relief.
+- **Hors connexion** : `site/sw.js` garde une copie du site, des derniers bulletins et des PDF déjà ouverts. Le réseau passe toujours en premier.
+- **Bulletins du jour gardés** : `veille` dans `data.json`. La page bascule sur demain quand la moitié des bulletins est parue, chaîne par chaîne.
+- **Évolution sur 7 jours** : `histo` dans `data.json` (risque, neige au sol). Les jours manquants sont relus dans l'archive de data.gouv.fr à chaque dépôt ou lancement manuel.
 - **Page laissée ouverte** : au retour sur la page, les données sont relues et la date est recalculée.
 - **Dépôt pendant la surveillance** : le script voit la nouvelle version sous 5 minutes et la met en ligne.
 - **Page station** : météo d'Open-Meteo, gratuite tant que le site n'a ni publicité ni abonnement. Fonds de carte de l'IGN, pistes d'OpenSnowMap : garder les mentions affichées sur la carte. `leaflet.js` et `leaflet.css` (Leaflet 1.9.4, licence BSD) affichent la carte.
