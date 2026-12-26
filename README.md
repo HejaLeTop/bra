@@ -32,6 +32,7 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 - **Page station** : météo d'Open-Meteo, gratuite tant que le site n'a ni publicité ni abonnement. Fonds de carte de l'IGN, pistes d'OpenSnowMap : garder les mentions affichées sur la carte. `leaflet.js` et `leaflet.css` (Leaflet 1.9.4, licence BSD) affichent la carte.
 - **Neige des 3 jours** : le BRA mesure par tranches de 24 h, de 7 h à 7 h. Pour une sortie le jeudi, le site additionne lundi, mardi et mercredi, soit la neige tombée jusqu'au jeudi 7 h.
 - **Horaires** : lignes `cron` de `.github/workflows/bulletins.yml`, en heure UTC. GitHub peut les retarder ou en sauter : un seul départ entre midi et 21 h 30 suffit, le script surveille ensuite les parutions toutes les 5 minutes jusqu'au dernier bulletin.
+- **Style 1979** : habillage au choix du visiteur, mémorisé sur son appareil (`localStorage`, clé `style`). Tout est dans le bloc `[data-style="1979"]` de la page. Dessins originaux : ne pas y mettre d'image, de musique ni de portrait du film. Ne jamais y changer les couleurs de risque ni les consignes de sécurité.
 - **Version de test** : `site/test/index.html`, à l'adresse `/bra/test/`. Elle lit les mêmes données que la page principale.
 
 - **BRA en PDF** : ouvert à tous les visiteurs, sans compte ni clé. Avec la clé, le script copie les PDF officiels dans la page ; sinon le bouton ouvre le PDF relayé par Camptocamp.
