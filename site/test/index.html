@@ -137,7 +137,7 @@ let ALL=[],M=[],S=[],CA={},C=null,ch="an",ref="",per=3,mc=0,pg=1;const RV=new Se
 // Dates
 const pad=n=>String(n).padStart(2,"0"),iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()),D=s=>new Date(s+"T12:00"),plus=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return iso(d)};
 const now=()=>DEMO?.now||iso(new Date()),f=(s,o)=>D(s).toLocaleDateString("fr-FR",o),wd=s=>f(s,{weekday:"long"}),lg=s=>f(s,{weekday:"long",day:"numeric",month:"long"});
-const rel=s=>s===now()?"aujourd'hui":s===plus(now(),1)?"demain":"",cap=s=>s[0].toUpperCase()+s.slice(1);
+const rel=s=>s===now()?"aujourd'hui":s===plus(now(),1)?"demain":"",cap=s=>s?s[0].toUpperCase()+s.slice(1):"";
 const nb=(v,u)=>v==null?"–":Math.round(v)+" "+u,NR=["inconnu","faible","limité","marqué","fort","très fort"];
 const dg=(r,z)=>`<span class="dg r${r||0}" ${z?`style="--z:${z}px"`:""} aria-hidden="true">${r||"?"}</span>`;
 const jour=m=>m.jour===ref,ok=m=>jour(m)&&note(m)!=null&&m.risque&&m.risque<4,rk=m=>"Risque "+NR[m.risque||0];
