@@ -1,0 +1,60 @@
+name: Mise à jour BRA
+
+on:
+  schedule:
+    # Heures en UTC. Couvre 15 h - 21 h à Paris, en heure d'hiver comme d'été.
+    - cron: "7,22,37,52 13-19 * 1-5,11,12 *"
+    # Rattrapage du matin, si un bulletin a été corrigé
+    - cron: "17 5 * 1-5,11,12 *"
+    # Contrôle des liens, le lundi
+    - cron: "41 8 * 1-5,11,12 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: bra
+  cancel-in-progress: false
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Lire les bulletins
+        id: bra
+        run: python3 scripts/maj_bra.py
+        env:
+          METEOFRANCE_API_KEY: ${{ secrets.METEOFRANCE_API_KEY }}
+      - name: Enregistrer les données
+        if: steps.bra.outputs.change == 'oui'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data.json
+          git commit -m "Mise à jour des BRA"
+          git push
+      - name: Préparer la page
+        if: steps.bra.outputs.change == 'oui' || github.event_name != 'schedule'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - name: Mettre la page en ligne
+        id: pages
+        if: steps.bra.outputs.change == 'oui' || github.event_name != 'schedule'
+        uses: actions/deploy-pages@v5
+      - name: Contrôler les liens des stations
+        if: github.event.schedule == '41 8 * 1-5,11,12 1'
+        timeout-minutes: 8
+        run: python3 scripts/maj_bra.py --liens
