@@ -26,13 +26,14 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 - **Cartes des massifs** : relief ombré de l'IGN, chargé par le navigateur du visiteur. S'il ne répond pas, la carte reste lisible sans relief.
 - **Hors connexion** : `site/sw.js` garde une copie du site, des derniers bulletins et des PDF déjà ouverts. Le réseau passe toujours en premier.
 - **Bulletins du jour gardés** : `veille` dans `data.json`. La page bascule sur demain quand la moitié des bulletins est parue, chaîne par chaîne.
-- **Évolution sur 7 jours** : `histo` dans `data.json` (risque, neige au sol). Les jours manquants sont relus dans l'archive de data.gouv.fr à chaque dépôt ou lancement manuel.
+- **Évolution sur 7 jours** : `histo` dans `data.json` (risque, neige au sol, vent du jour, vent de la veille). Les jours manquants sont relus dans l'archive de data.gouv.fr à chaque dépôt ou lancement manuel.
 - **Page laissée ouverte** : au retour sur la page, les données sont relues et la date est recalculée.
 - **Dépôt pendant la surveillance** : le script voit la nouvelle version sous 5 minutes et la met en ligne.
 - **Page station** : météo d'Open-Meteo, gratuite tant que le site n'a ni publicité ni abonnement. Fonds de carte de l'IGN, pistes d'OpenSnowMap : garder les mentions affichées sur la carte. `leaflet.js` et `leaflet.css` (Leaflet 1.9.4, licence BSD) affichent la carte.
 - **Neige des 3 jours** : le BRA mesure par tranches de 24 h, de 7 h à 7 h. Pour une sortie le jeudi, le site additionne lundi, mardi et mercredi, soit la neige tombée jusqu'au jeudi 7 h.
 - **Horaires** : lignes `cron` de `.github/workflows/bulletins.yml`, en heure UTC. GitHub peut les retarder ou en sauter : un seul départ entre midi et 21 h 30 suffit, le script surveille ensuite les parutions toutes les 5 minutes jusqu'au dernier bulletin.
 - **Style 1979** : habillage au choix du visiteur, mémorisé sur son appareil (`localStorage`, clé `style`). Tout est dans le bloc `[data-style="1979"]` de la page. Dessins originaux : ne pas y mettre d'image, de musique ni de portrait du film. Ne jamais y changer les couleurs de risque ni les consignes de sécurité.
+- **Qualité de la neige sur l'accueil** : `surface` relève des mots du BRA (soufflée, croûtée, humide, légère) et `chute` donne le vent pendant les chutes, tiré de `histo`. Aucune IA : relire quelques bulletins si la rédaction de Météo-France change.
 - **Version de test** : `site/test/index.html`, à l'adresse `/bra/test/`. Elle lit les mêmes données que la page principale.
 
 - **BRA en PDF** : ouvert à tous les visiteurs, sans compte ni clé. Avec la clé, le script copie les PDF officiels dans la page ; sinon le bouton ouvre le PDF relayé par Camptocamp.

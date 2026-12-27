@@ -174,6 +174,8 @@ def analyser(xml, code):
         "neige24": n24, "neige72": n72,
         "neige": [[j.isoformat(), *neige[j]] for j in sorted(neige) if j <= jour][-8:],
         "neige_alti": nombre(racine.find("NEIGEFRAICHE"), "ALTITUDESS"),
+        "vent_jour": extremum(max, [nombre(e, "FF1") for e in journee]),
+        "vent_hier": extremum(max, [nombre(e, "FF1") for e in passe]),
         "vent": vent, "vent_veille": bool(passe), "iso": iso, "ciel": round(sum(ciel) / len(ciel), 2) if ciel else None,
         "vent_haut": haut, "vent_haut_alti": nombre(meteo, "ALTITUDEVENT2"),
         "vent_alti": nombre(meteo, "ALTITUDEVENT1"),
@@ -423,18 +425,21 @@ def mettre_a_jour(anciens, lire, verifier_pdf=pdf_en_ligne):
 
 
 def completer_histo(histo, massifs, lire=ouvrir):
-    """Risque et hauteur de neige des 7 derniers jours : {massif: {jour: [risque, hauteur]}}.
+    """Les 7 derniers jours : {massif: {jour: [risque, hauteur de neige, vent du jour, vent de la veille]}}.
+
+    Les deux vents servent à dire si la neige est tombée avec du vent.
 
     Le bulletin en cours s'ajoute à chaque passage. Les jours manquants sont relus dans l'archive
     de data.gouv.fr, publiée avec du retard : un jour encore absent sera cherché la fois suivante."""
     fin = max(m["jour"] for m in massifs)
     debut = (date.fromisoformat(fin) - timedelta(days=7)).isoformat()
+    ligne = lambda m: [m["risque"], m["base"], m.get("vent_jour"), m.get("vent_hier")]
     neuf = {str(m["code"]): dict(histo.get(str(m["code"]), {})) for m in massifs}
     for m in massifs:
-        neuf[str(m["code"])][m["jour"]] = [m["risque"], m["base"]]
+        neuf[str(m["code"])][m["jour"]] = ligne(m)
     for i in range(7, 0, -1):
         jour = date.fromisoformat(fin) - timedelta(days=i)
-        manquants = [m["code"] for m in massifs if jour.isoformat() not in neuf[str(m["code"])]]
+        manquants = [m["code"] for m in massifs if len(neuf[str(m["code"])].get(jour.isoformat(), [])) < 4]
         if not manquants or lire is None:
             continue
         try:
@@ -447,7 +452,7 @@ def completer_histo(histo, massifs, lire=ouvrir):
                 try:
                     time.sleep(.3)
                     b = analyser(lire(index[code][1]), code)
-                    neuf[str(code)][b["jour"]] = [b["risque"], b["base"]]
+                    neuf[str(code)][b["jour"]] = ligne(b)
                 except (HorsSaison, OSError, ValueError, ET.ParseError, AttributeError, TypeError) as e:
                     print(f"Archive du {jour}, {MASSIFS[code]} : {e}")
         print(f"Historique du {jour} : {len(manquants)} bulletins demandés, {len(index)} trouvés.")
