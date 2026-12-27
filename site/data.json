@@ -5,12 +5,12 @@
    "code": 1,
    "nom": "Chablais",
    "chaine": "an",
-   "jour": "2026-12-27",
-   "parution": "2026-12-26T15:54:00",
+   "jour": "2026-12-28",
+   "parution": "2026-12-27T16:07:00",
    "risque": 2,
    "risque_texte": "2 au-dessus de 2000 m, 1 en dessous",
    "risque_j2": 2,
-   "j2_texte": "Lundi, la journée est assez ensoleillée, quelques nuages accrochent les pentes de moyenne montagne. Plutôt doux. \nPeu d'évolution du risque : les plaques à vent sont toujours réactives en altitude et des avalanches de fond restent possibles.",
+   "j2_texte": "Mardi, la journée plutôt ensoleillée, quelques nuages accrochent les pentes de moyenne montagne. \nLe risque est stationnaire : les plaques à vent restent réactives et des avalanches de fond sont toujours possibles.",
    "eviter": [
     "N",
     "NE",
@@ -28,14 +28,9 @@
     "Neige soufflée",
     "Avalanche de glissement"
    ],
-   "neige24": 0,
-   "neige72": 0,
+   "neige24": 4,
+   "neige72": 4,
    "neige": [
-    [
-     "2026-12-20",
-     20.0,
-     25.0
-    ],
     [
      "2026-12-21",
      2.0,
@@ -70,34 +65,39 @@
      "2026-12-27",
      3.0,
      5.0
+    ],
+    [
+     "2026-12-28",
+     0.0,
+     0.0
     ]
    ],
    "neige_alti": 1800.0,
-   "vent_jour": 35.0,
-   "vent_hier": 40.0,
-   "vent": 40.0,
+   "vent_jour": 10.0,
+   "vent_hier": 35.0,
+   "vent": 35.0,
    "vent_veille": true,
-   "iso": 2400.0,
-   "ciel": 0.25,
-   "vent_haut": 55.0,
+   "iso": 1700.0,
+   "ciel": 0.55,
+   "vent_haut": 40.0,
    "vent_haut_alti": 2500.0,
    "vent_alti": 2000.0,
    "base": 60.0,
    "base_alti": 1500.0,
-   "pdf": "pdf/1.pdf?20261226155400",
+   "pdf": "pdf/1.pdf?20261227160700",
    "pdf_attendu": null,
    "matin": [
-    81.0,
-    25.0
+    2.0,
+    10.0
    ],
    "aprem": [
-    4.0,
-    20.0
+    3.0,
+    5.0
    ],
-   "resume": "Départs spontanés : Quelques départs au sol. \nDéclenchements skieurs : Formation de nouvelles plaques à vent dans le neige légère.",
-   "stabilite": "Le vent d'Ouest à Nord se renforce et crée des nouvelles instabilités dans le manteau neigeux. \n\nDéclenchements provoqués : \n* Plaques à vent : elles se forment au fil de la journée sous le vent d'Ouest à Nord. Possibles parfois loin des crêtes. Elles se forment dans la neige restée légère en ubacs (versants à l'ombre) : principalement au-dessus de 2200 m, plus rarement dès 2000 m. Elles s'ajoutent aux plaques à vent formées les jours précédents par le vent de Nord qui restent réactives. Taille 1 (petite) à 2 (moyenne). \nObservables : fissures sous les skis, transport de neige par le vent, zones d'accumulations ... \n* Facteur aggravant : Au-dessus de 2500 m en ubacs (versants à l'ombre), une couche fragile est enfouie dans le manteau neigeux. Elle peut être déclenchée lors d'une avalanche en cascade. Les plaques, mentionnées ci-dessus, peuvent donc être plus épaisses et plus larges (taille 3 : grande). \n\nDéparts spontanés :\n* Avalanche de glissement (=plaque de fond) : départ possible au-dessus de 1800 m en tous versants. Possible à toute heure du jour et de la nuit dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 2 (moyenne), très rarement 3 (grande).",
-   "qualite": "Enneigement : \nPour la saison, l’enneigement est normal, voire légèrement excédentaire, à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300/1400 m. \nLes crêtes sont pelées. \n\nQualité de la neige ce dimanche :\n* En dessous de 2200 m en ubac et à toute altitude en adret : fine croûte de regel cassante sous les skis le matin, sur un fond dense humidifié. La croûte se ramollit en journée. Enfoncement piéton de 15/30 cm. \n* Au-dessus de 2200 m en ubac : 20/30 cm de neige restée froide en surface. Elle est globalement dense et/ou durcie dû au travail du vent, mais elle est restée légère dans les combes abritées.",
-   "meteo": "Faiblement perturbé le matin (3-5 cm de neige). Nuageux l'après-midi. Le vent se renforce en montagne."
+   "resume": "Départs spontanés : Départs au sol dans les pentes raides et lisses. \nDéclenchements skieurs : Plaques à vent réactives en altitude.",
+   "stabilite": "Le vent crée des nouvelles instabilités dans la neige restée meuble. \n\nDéclenchements provoqués : \n* Plaques à vent : elles se sont formées sous le vent d'Ouest à Nord et continuent à prendre de l'ampleur au fil de la journée sous le fort vent. Plaques formées parfois loin des crêtes, là où la neige est restée meuble. Principalement au-dessus de 2000 m en versants E/N/W. Taille 1 (petite) à 2 (moyenne). \nObservables : fissures sous les skis, transport de neige par le vent, zones d'accumulations ... \n* Facteur aggravant : Au-dessus de 2500 m, une couche fragile est enfouie dans le manteau neigeux. Elle peut être déclenchée lors d'une avalanche en cascade. Les plaques, mentionnées ci-dessus, peuvent donc être plus épaisses et plus larges (taille 3 : grande). \n\nDéparts spontanés :\n* Avalanche de glissement (=plaque de fond) : départ possible entre 1700 et 2400 m en tous versants. Possible à toute heure du jour et de la nuit dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 2 (moyenne), rarement 3 (grande).",
+   "qualite": "Enneigement : \nPour la saison, l’enneigement est normal, voire légèrement excédentaire, à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300/1400 m. \nLes crêtes sont pelées. \n\nQualité de la neige ce lundi :\n* En dessous de 2000 m en ubac et à toute altitude en adret : fine croûte de regel cassante sous les skis le matin, sur un fond dense humidifié. La croûte se ramollit en journée. Enfoncement piéton de 15/25 cm. \n* Au-dessus de 2000 m en ubac : La neige est restée froide, densifiée. Elle est souvent cartonnée à cause du vent, mais elle reste meuble sur 10/20 cm. Dans les combes abritées, elle est restée légère en surface.",
+   "meteo": "Nombreux passages nuageux à différentes altitudes, quelques éclaircies surtout l'après-midi. Vent modéré."
   },
   {
    "code": 2,
@@ -2244,6 +2244,104 @@
  ],
  "veille": [
   {
+   "code": 1,
+   "nom": "Chablais",
+   "chaine": "an",
+   "jour": "2026-12-27",
+   "parution": "2026-12-26T15:54:00",
+   "risque": 2,
+   "risque_texte": "2 au-dessus de 2000 m, 1 en dessous",
+   "risque_j2": 2,
+   "j2_texte": "Lundi, la journée est assez ensoleillée, quelques nuages accrochent les pentes de moyenne montagne. Plutôt doux. \nPeu d'évolution du risque : les plaques à vent sont toujours réactives en altitude et des avalanches de fond restent possibles.",
+   "eviter": [
+    "N",
+    "NE",
+    "E",
+    "O",
+    "NO"
+   ],
+   "tranches": [
+    "1",
+    "2",
+    "2000",
+    "<2000"
+   ],
+   "situations": [
+    "Neige soufflée",
+    "Avalanche de glissement"
+   ],
+   "neige24": 0,
+   "neige72": 0,
+   "neige": [
+    [
+     "2026-12-20",
+     20.0,
+     25.0
+    ],
+    [
+     "2026-12-21",
+     2.0,
+     6.0
+    ],
+    [
+     "2026-12-22",
+     0.0,
+     2.0
+    ],
+    [
+     "2026-12-23",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-24",
+     0.0,
+     1.0
+    ],
+    [
+     "2026-12-25",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-27",
+     3.0,
+     5.0
+    ]
+   ],
+   "neige_alti": 1800.0,
+   "vent_jour": 35.0,
+   "vent_hier": 40.0,
+   "vent": 40.0,
+   "vent_veille": true,
+   "iso": 2400.0,
+   "ciel": 0.25,
+   "vent_haut": 55.0,
+   "vent_haut_alti": 2500.0,
+   "vent_alti": 2000.0,
+   "base": 60.0,
+   "base_alti": 1500.0,
+   "pdf": null,
+   "pdf_attendu": null,
+   "matin": [
+    81.0,
+    25.0
+   ],
+   "aprem": [
+    4.0,
+    20.0
+   ],
+   "resume": "Départs spontanés : Quelques départs au sol. \nDéclenchements skieurs : Formation de nouvelles plaques à vent dans le neige légère.",
+   "stabilite": "Le vent d'Ouest à Nord se renforce et crée des nouvelles instabilités dans le manteau neigeux. \n\nDéclenchements provoqués : \n* Plaques à vent : elles se forment au fil de la journée sous le vent d'Ouest à Nord. Possibles parfois loin des crêtes. Elles se forment dans la neige restée légère en ubacs (versants à l'ombre) : principalement au-dessus de 2200 m, plus rarement dès 2000 m. Elles s'ajoutent aux plaques à vent formées les jours précédents par le vent de Nord qui restent réactives. Taille 1 (petite) à 2 (moyenne). \nObservables : fissures sous les skis, transport de neige par le vent, zones d'accumulations ... \n* Facteur aggravant : Au-dessus de 2500 m en ubacs (versants à l'ombre), une couche fragile est enfouie dans le manteau neigeux. Elle peut être déclenchée lors d'une avalanche en cascade. Les plaques, mentionnées ci-dessus, peuvent donc être plus épaisses et plus larges (taille 3 : grande). \n\nDéparts spontanés :\n* Avalanche de glissement (=plaque de fond) : départ possible au-dessus de 1800 m en tous versants. Possible à toute heure du jour et de la nuit dans les pentes raides et lisses (pentes herbeuses, dalles rocheuses). Taille 2 (moyenne), très rarement 3 (grande).",
+   "qualite": "Enneigement : \nPour la saison, l’enneigement est normal, voire légèrement excédentaire, à toutes altitudes.\nOn peut chausser les skis au-dessus de 1300/1400 m. \nLes crêtes sont pelées. \n\nQualité de la neige ce dimanche :\n* En dessous de 2200 m en ubac et à toute altitude en adret : fine croûte de regel cassante sous les skis le matin, sur un fond dense humidifié. La croûte se ramollit en journée. Enfoncement piéton de 15/30 cm. \n* Au-dessus de 2200 m en ubac : 20/30 cm de neige restée froide en surface. Elle est globalement dense et/ou durcie dû au travail du vent, mais elle est restée légère dans les combes abritées.",
+   "meteo": "Faiblement perturbé le matin (3-5 cm de neige). Nuageux l'après-midi. Le vent se renforce en montagne."
+  },
+  {
    "code": 7,
    "nom": "Chartreuse",
    "chaine": "an",
@@ -3614,6 +3712,12 @@
     60.0,
     35.0,
     40.0
+   ],
+   "2026-12-28": [
+    2,
+    60.0,
+    10.0,
+    35.0
    ]
   },
   "2": {
