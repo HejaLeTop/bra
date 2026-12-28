@@ -33,7 +33,7 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 - **Neige des 3 jours** : le BRA mesure par tranches de 24 h, de 7 h à 7 h. Pour une sortie le jeudi, le site additionne lundi, mardi et mercredi, soit la neige tombée jusqu'au jeudi 7 h.
 - **Horaires** : lignes `cron` de `.github/workflows/bulletins.yml`, en heure UTC. GitHub peut les retarder ou en sauter : un seul départ entre midi et 21 h 30 suffit, le script surveille ensuite les parutions toutes les 5 minutes jusqu'au dernier bulletin.
 - **Style 1979** : seul design du site. Tout est dans le bloc `[data-style="1979"]` de la page. Dessins originaux : ne pas y mettre d'image, de musique ni de portrait du film. Ne jamais y changer les couleurs de risque ni les consignes de sécurité.
-- **Qualité de la neige sur l'accueil** : `surface` relève des mots du BRA (soufflée, croûtée, humide, légère) et `chute` donne le vent pendant les chutes, tiré de `histo`. Aucune IA : relire quelques bulletins si la rédaction de Météo-France change.
+- **Qualité de la neige sur l'accueil** : `surface` relève des mots du BRA (soufflée, dure, croûtée, humide, légère) et `chute` donne le vent pendant les chutes, tiré de `histo`. Aucune IA : relire quelques bulletins si la rédaction de Météo-France change.
 - **Version de test** : `site/test/index.html`, à l'adresse `/bra/test/`. Elle lit les mêmes données que la page principale.
 
 - **BRA en PDF** : ouvert à tous les visiteurs, sans compte ni clé. Avec la clé, le script copie les PDF officiels dans la page ; sinon le bouton ouvre le PDF relayé par Camptocamp.
