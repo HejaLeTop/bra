@@ -1778,40 +1778,31 @@
    "code": 19,
    "nom": "Champsaur",
    "chaine": "as",
-   "jour": "2026-12-29",
-   "parution": "2026-12-28T15:55:00",
+   "jour": "2026-12-30",
+   "parution": "2026-12-29T15:47:00",
    "risque": 2,
-   "risque_texte": "2 au-dessus de 2000 m, 1 en dessous",
-   "risque_j2": 2,
-   "j2_texte": "Peu de changement à attendre à part une diminution de l'activité en neige humide. En effet les nuages deviennent plus nombreux au fil de la journée et l'isotherme 0 degré est en baisse. Maintien d'un incide de risque limité.",
+   "risque_texte": "2 au-dessus de 2200 m, 1 en dessous",
+   "risque_j2": 3,
+   "j2_texte": "Risque en hausse, devenant marqué. Un peu de neige fraîche fortement ventée.",
    "eviter": [
     "N",
     "NE",
     "E",
-    "SE",
-    "S",
-    "SO",
     "O",
     "NO"
    ],
    "tranches": [
     "1",
     "2",
-    "2000",
-    "<2000"
+    "2200",
+    "<2200"
    ],
    "situations": [
-    "Neige soufflée",
-    "Neige humide"
+    "Couche fragile persistante"
    ],
    "neige24": 0,
    "neige72": 0,
    "neige": [
-    [
-     "2026-12-22",
-     1.0,
-     5.0
-    ],
     [
      "2026-12-23",
      0.0,
@@ -1846,34 +1837,39 @@
      "2026-12-29",
      0.0,
      0.0
+    ],
+    [
+     "2026-12-30",
+     15.0,
+     25.0
     ]
    ],
    "neige_alti": 1800.0,
-   "vent_jour": 10.0,
-   "vent_hier": 50.0,
-   "vent": 50.0,
+   "vent_jour": 15.0,
+   "vent_hier": 10.0,
+   "vent": 15.0,
    "vent_veille": true,
-   "iso": 3500.0,
-   "ciel": 1.0,
-   "vent_haut": 80.0,
+   "iso": 3000.0,
+   "ciel": 0.3,
+   "vent_haut": 20.0,
    "vent_haut_alti": 3000.0,
    "vent_alti": 2000.0,
-   "base": 75.0,
+   "base": 50.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/19.pdf?20261228155500",
+   "pdf": "pdf/19.pdf?20261229154700",
    "pdf_attendu": null,
    "matin": [
-    0.0,
-    5.0
+    4.0,
+    10.0
    ],
    "aprem": [
-    0.0,
-    5.0
+    4.0,
+    15.0
    ],
-   "resume": "Départs spontanés : en neige humide au soleil.\nDéclenchements skieurs : plaques résiduelles en place + neige humide en pentes raides ensoleillées.",
-   "stabilite": "RARES INSTABILITÉS EN NEIGE VENTÉE - UN PEU D’ACTIVITÉ NATURELLE AU SOLEIL\n\nDéclenchements provoqués : au-dessus de 2000/2200 m environ, des plaques sont encore en place formées par le fort vent de nord. Elles deviennent de plus en plus difficiles à déclencher, mais peuvent encore localement céder au passage d'un pratiquant. Elles génèrent des avalanches de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est). \nDans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille. \n\nDéparts spontanés : peu probables en début de journée après un bon regel nocturne, puis quelques départs ponctuels de neige s'humidifiant sont possibles sous l'effet de la douceur et du bon ensoleillement. Avalanche de taille petite à rarement moyenne (taille 1 à 2), dans les pentes raides près des rochers.",
-   "qualite": "Qualification de l'enneigement : proche des normales en versants nord de haute altitude mais très hétérogène après l'épisode venté des derniers jours. Devenant déficitaire à basse altitude et en versants sud sous l'effet du redoux et du bon ensoleillement.\nDonnées observées : 70 cm de neige totale à la nivôse d'Orcières à 2280 m, 91 cm au-dessus de Prapic à 2480 m. \n\nLimite de l'enneigement skiable : on peut chausser vers 1500/1600 m, mais il faut monter vers 1800/1900 m pour pouvoir skier confortablement en ubacs, et vers 2000 m en adrets. \n\nÉtat de la neige de surface :  neige souvent travaillée par le fort vent des derniers jours, certaines crêtes sont dégarnies. Quelques secteurs en neige froide encore meuble en versants nord bien abrités au dessus de 2100/2200 m. En versants ensoleillés, neige en cycle printanier, croutée le matin, s'humidifiant en cours de journée.",
-   "meteo": "Ensoleillé et très doux."
+   "resume": "Départs spontanés : peu probables\nDéclenchements skieurs : rares, mais parfois volumineux",
+   "stabilite": "INSTABILITÉS TRÈS RÉSIDUELLES MAIS POTENTIELLEMENT LARGES\n\nDéclenchements provoqués : le manteau neigeux est le plus souvent bien stabilisé. Les instabilités sont rares, mais encore déclenchables au passage d'un seul pratiquant, et peuvent occasionner des avalanches de taille moyenne (taille 2). Ces instabilités se situent surtout  au-dessus de 2200 m d'altitude dans les orientations peu ensoleillées, et pas trop loin des crêtes. Le vent fort de secteur Nord le week-end de Noël a formé des plaques dures bien visibles, mais le danger réside plutôt dans la présence d'une couche fragile persistante en subsurface, qui elle n'est pas forcément identifiable depuis la surface. Observables : tests du bâton, \"woumfs\", changements rapides de texture de la neige de surface, entre neige fortement durcie par le vent et \"vieille poudre\".\n\nDéparts spontanés : peu probables ; là où la neige s'est humidifiée, elle est désormais bien stable.",
+   "qualite": "Qualification de l'enneigement : déficitaire pour une fin décembre, en raison du vent fort et de la douceur des derniers jours.\nDonnées observées : 70 cm de neige totale à la nivôse d'Orcières à 2280 m, 91 cm au-dessus de Prapic à 2480 m. \n\nLimite de l'enneigement skiable : vers 1600/1700 m en ubacs, 2000/2100 m en adrets.\n\nÉtat de la neige de surface : fortement durcie par le vent, crêtes dégarnies ou pelées. De bien rares secteurs en neige froide encore meuble en versants nord très abrités, en cœur de massif. Manteau printanier dans les adrets raides, peu d'humidification en journée avec le ciel nuageux.",
+   "meteo": "Couvert et plafond élevé le matin, timides éclaircies l'après-midi. La nuit suivante, 10/20 cm de neige"
   },
   {
    "code": 20,
@@ -3158,6 +3154,107 @@
    "meteo": "Ensoleillé et très doux."
   },
   {
+   "code": 19,
+   "nom": "Champsaur",
+   "chaine": "as",
+   "jour": "2026-12-29",
+   "parution": "2026-12-28T15:55:00",
+   "risque": 2,
+   "risque_texte": "2 au-dessus de 2000 m, 1 en dessous",
+   "risque_j2": 2,
+   "j2_texte": "Peu de changement à attendre à part une diminution de l'activité en neige humide. En effet les nuages deviennent plus nombreux au fil de la journée et l'isotherme 0 degré est en baisse. Maintien d'un incide de risque limité.",
+   "eviter": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+   ],
+   "tranches": [
+    "1",
+    "2",
+    "2000",
+    "<2000"
+   ],
+   "situations": [
+    "Neige soufflée",
+    "Neige humide"
+   ],
+   "neige24": 0,
+   "neige72": 0,
+   "neige": [
+    [
+     "2026-12-22",
+     1.0,
+     5.0
+    ],
+    [
+     "2026-12-23",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-24",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-25",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-27",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-28",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-29",
+     0.0,
+     0.0
+    ]
+   ],
+   "neige_alti": 1800.0,
+   "vent_jour": 10.0,
+   "vent_hier": 50.0,
+   "vent": 50.0,
+   "vent_veille": true,
+   "iso": 3500.0,
+   "ciel": 1.0,
+   "vent_haut": 80.0,
+   "vent_haut_alti": 3000.0,
+   "vent_alti": 2000.0,
+   "base": 75.0,
+   "base_alti": 2000.0,
+   "pdf": null,
+   "pdf_attendu": null,
+   "matin": [
+    0.0,
+    5.0
+   ],
+   "aprem": [
+    0.0,
+    5.0
+   ],
+   "resume": "Départs spontanés : en neige humide au soleil.\nDéclenchements skieurs : plaques résiduelles en place + neige humide en pentes raides ensoleillées.",
+   "stabilite": "RARES INSTABILITÉS EN NEIGE VENTÉE - UN PEU D’ACTIVITÉ NATURELLE AU SOLEIL\n\nDéclenchements provoqués : au-dessus de 2000/2200 m environ, des plaques sont encore en place formées par le fort vent de nord. Elles deviennent de plus en plus difficiles à déclencher, mais peuvent encore localement céder au passage d'un pratiquant. Elles génèrent des avalanches de taille petite à moyenne (taille 1 à 2). Une grande avalanche (taille 3) n'est pas exclue en cas de sollicitation d'une couche fragile persistante enfouie dans le manteau neigeux, présente dans un large versant nord (ouest, nord, est). \nDans les pentes raides ensoleillées, un pratiquant peut favoriser un départ de neige humide sous les skis, souvent de petite taille. \n\nDéparts spontanés : peu probables en début de journée après un bon regel nocturne, puis quelques départs ponctuels de neige s'humidifiant sont possibles sous l'effet de la douceur et du bon ensoleillement. Avalanche de taille petite à rarement moyenne (taille 1 à 2), dans les pentes raides près des rochers.",
+   "qualite": "Qualification de l'enneigement : proche des normales en versants nord de haute altitude mais très hétérogène après l'épisode venté des derniers jours. Devenant déficitaire à basse altitude et en versants sud sous l'effet du redoux et du bon ensoleillement.\nDonnées observées : 70 cm de neige totale à la nivôse d'Orcières à 2280 m, 91 cm au-dessus de Prapic à 2480 m. \n\nLimite de l'enneigement skiable : on peut chausser vers 1500/1600 m, mais il faut monter vers 1800/1900 m pour pouvoir skier confortablement en ubacs, et vers 2000 m en adrets. \n\nÉtat de la neige de surface :  neige souvent travaillée par le fort vent des derniers jours, certaines crêtes sont dégarnies. Quelques secteurs en neige froide encore meuble en versants nord bien abrités au dessus de 2100/2200 m. En versants ensoleillés, neige en cycle printanier, croutée le matin, s'humidifiant en cours de journée.",
+   "meteo": "Ensoleillé et très doux."
+  },
+  {
    "code": 20,
    "nom": "Embrunais-Parpaillon",
    "chaine": "as",
@@ -4034,6 +4131,12 @@
     75.0,
     10.0,
     50.0
+   ],
+   "2026-12-30": [
+    2,
+    50.0,
+    15.0,
+    10.0
    ]
   },
   "20": {
