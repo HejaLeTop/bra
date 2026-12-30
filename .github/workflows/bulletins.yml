@@ -79,7 +79,11 @@ jobs:
           artifact_name: github-pages-2
       - name: Continuer la surveillance
         if: ${{ !cancelled() && steps.bra.outputs.suite == 'oui' }}
-        run: gh workflow run bulletins.yml --repo "$GITHUB_REPOSITORY" --ref main -f suite=true
+        # Une modification arrivée pendant la mise en ligne n'y figure pas : le passage suivant la publie aussitôt
+        run: |
+          suite=true
+          git fetch -q origin main && { git diff --quiet HEAD FETCH_HEAD -- || suite=false; }
+          gh workflow run bulletins.yml --repo "$GITHUB_REPOSITORY" --ref main -f suite=$suite
         env:
           GH_TOKEN: ${{ github.token }}
       # Filet de sécurité : GitHub saute souvent les départs programmés de « Neige à venir »
