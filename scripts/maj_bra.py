@@ -425,21 +425,22 @@ def mettre_a_jour(anciens, lire, verifier_pdf=pdf_en_ligne):
 
 
 def completer_histo(histo, massifs, lire=ouvrir):
-    """Les 7 derniers jours : {massif: {jour: [risque, hauteur de neige, vent du jour, vent de la veille]}}.
+    """Les 7 derniers jours : {massif: {jour: [risque, hauteur de neige, vent du jour, vent de la veille,
+    isotherme 0 °C le plus haut du jour]}}.
 
-    Les deux vents servent à dire si la neige est tombée avec du vent.
+    Les vents et l'isotherme servent à dire si la neige est tombée avec du vent, et si elle s'est abîmée depuis.
 
     Le bulletin en cours s'ajoute à chaque passage. Les jours manquants sont relus dans l'archive
     de data.gouv.fr, publiée avec du retard : un jour encore absent sera cherché la fois suivante."""
     fin = max(m["jour"] for m in massifs)
     debut = (date.fromisoformat(fin) - timedelta(days=7)).isoformat()
-    ligne = lambda m: [m["risque"], m["base"], m.get("vent_jour"), m.get("vent_hier")]
+    ligne = lambda m: [m["risque"], m["base"], m.get("vent_jour"), m.get("vent_hier"), m.get("iso")]
     neuf = {str(m["code"]): dict(histo.get(str(m["code"]), {})) for m in massifs}
     for m in massifs:
         neuf[str(m["code"])][m["jour"]] = ligne(m)
     for i in range(7, 0, -1):
         jour = date.fromisoformat(fin) - timedelta(days=i)
-        manquants = [m["code"] for m in massifs if len(neuf[str(m["code"])].get(jour.isoformat(), [])) < 4]
+        manquants = [m["code"] for m in massifs if len(neuf[str(m["code"])].get(jour.isoformat(), [])) < 5]
         if not manquants or lire is None:
             continue
         try:
