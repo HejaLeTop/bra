@@ -82,6 +82,15 @@ jobs:
         run: gh workflow run bulletins.yml --repo "$GITHUB_REPOSITORY" --ref main -f suite=true
         env:
           GH_TOKEN: ${{ github.token }}
+      # Filet de sécurité : GitHub saute souvent les départs programmés de « Neige à venir »
+      - name: Relancer les prévisions de neige si elles datent
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: |
+          python3 -c "import json,sys; from datetime import datetime,timezone as z; sys.exit((datetime.now(z.utc)-datetime.fromisoformat(json.load(open('site/neige.json'))['lu'])).total_seconds()<8*3600)" || exit 0
+          gh workflow run neige.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Contrôler les liens des stations
         if: github.event.schedule == '41 8 * 1-5,11,12 1'
         timeout-minutes: 8
