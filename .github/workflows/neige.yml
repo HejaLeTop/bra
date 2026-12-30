@@ -2,9 +2,9 @@ name: Neige à venir
 
 on:
   schedule:
-    # 6 h 20 et 15 h 40 à Paris en hiver (heures en UTC ici)
-    - cron: "20 5 * 1-5,11,12 *"
-    - cron: "40 14 * 1-5,11,12 *"
+    # GitHub saute beaucoup de départs : un essai par heure de 6 h 20 à 17 h 20 (Paris, hiver),
+    # sans relecture si les prévisions ont moins de 6 heures
+    - cron: "20 5-16 * 1-5,11,12 *"
   workflow_dispatch:
 
 permissions:
@@ -23,7 +23,18 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: main
+      - name: Prévisions encore fraîches ?
+        id: age
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'FIN'
+          import json, os
+          from datetime import datetime, timezone
+          lu = datetime.fromisoformat(json.load(open("site/neige.json"))["lu"])
+          heures = (datetime.now(timezone.utc) - lu).total_seconds() / 3600
+          print("lire=" + ("non" if os.environ["GITHUB_EVENT_NAME"] == "schedule" and heures < 6 else "oui"))
+          FIN
       - name: Lire les prévisions
+        if: steps.age.outputs.lire == 'oui'
         run: python3 -u scripts/maj_neige.py
       - name: Enregistrer et mettre en ligne
         run: |
