@@ -1,0 +1,39 @@
+name: Neige à venir
+
+on:
+  schedule:
+    # 6 h 20 et 15 h 40 à Paris en hiver (heures en UTC ici)
+    - cron: "20 5 * 1-5,11,12 *"
+    - cron: "40 14 * 1-5,11,12 *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: neige
+  cancel-in-progress: false
+
+jobs:
+  lire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Lire les prévisions
+        run: python3 -u scripts/maj_neige.py
+      - name: Enregistrer et mettre en ligne
+        run: |
+          git add site/neige.json
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Neige à venir"
+          git pull --rebase origin main
+          git push
+          gh workflow run bulletins.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

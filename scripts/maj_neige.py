@@ -17,8 +17,8 @@ from zoneinfo import ZoneInfo
 
 FICHIER = Path(__file__).resolve().parent.parent / "site" / "neige.json"
 ALTITUDES = (1800, 2500)
-MODELES = ("meteofrance_seamless", "ecmwf_ifs025")
-VARIABLES = ("snowfall", "rain", "wind_gusts_10m")
+MODELES = ("meteofrance_seamless", "ecmwf_ifs")
+VARIABLES = ("precipitation", "temperature_2m", "wind_gusts_10m")
 # [latitude, longitude] de 4 points par massif, répartis sur du terrain entre 1 500 et 2 900 m
 POINTS = {
     "1": [[46.094, 6.792], [46.373, 6.756], [46.187, 6.61], [45.969, 6.683]],
@@ -67,6 +67,21 @@ def lire(lieux, modele):
             print(modele, e)
         time.sleep(30 * (essai + 1))
     return None
+
+
+def partager(s):
+    """Neige (cm) et pluie (mm) à partir des précipitations et de la température à l'altitude choisie.
+
+    La neige calculée par Open-Meteo est trop faible en montagne : le 30/12/2026, 3 et 6,5 cm en moyenne selon le modèle,
+    contre 14 cm dans les BRA. Avec cette règle : 12 et 11 cm. Tout en neige sous 0,5 °C, tout en pluie au-dessus de 2 °C,
+    et 1 cm de neige par mm d'eau (règle courante, la neige froide et légère peut faire davantage).
+    """
+    neige, pluie = [], []
+    for eau, t in zip(s["precipitation"], s["temperature_2m"]):
+        part = None if eau is None or t is None else max(0, min(1, (2 - t) / 1.5))
+        neige.append(None if part is None else eau * part)
+        pluie.append(None if part is None else eau * (1 - part))
+    return {"snowfall": neige, "rain": pluie, "wind_gusts_10m": s["wind_gusts_10m"]}
 
 
 def moyenne(series, heures):
@@ -128,9 +143,9 @@ def main():
         if any(s["time"] != temps for s in series):
             raise SystemExit("Heures différentes entre les modèles")
         for (code, alt, _), s in zip(lieux, series):
-            m = donnees.setdefault((code, alt), {}).setdefault(modele, {v: [] for v in VARIABLES})
-            for v in VARIABLES:
-                m[v].append(s[v])
+            m = donnees.setdefault((code, alt), {}).setdefault(modele, {"snowfall": [], "rain": [], "wind_gusts_10m": []})
+            for v, serie in partager(s).items():
+                m[v].append(serie)
     maintenant = datetime.now(ZoneInfo("Europe/Paris"))
     debut = (maintenant + timedelta(hours=1)).strftime("%Y-%m-%dT%H:00")
     sortie = {}
