@@ -20,7 +20,7 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 
 ## Modifier
 
-- **Note** : niveaux de départ dans `L` (0 ignoré à 3 beaucoup), poids de chaque niveau dans `PTS`, seuils dans `PLEIN` et `val`, dans `site/index.html`. Chaque visiteur peut régler le sien ; tout revient au réglage de départ à la visite suivante.
+- **Note** : niveaux de départ dans `L` (0 ignoré à 3 beaucoup), poids de chaque niveau dans `PTS`, seuils dans `val`, dans `site/index.html`. Chaque visiteur peut régler le sien ; tout revient au réglage de départ à la visite suivante.
 - **Stations** : `site/stations.json`. Pour chaque station : massif, altitudes du domaine (`bas`, `haut`), position GPS (`lat`, `lon`), lien. Facultatif : `"webcam"` et `"plan"`, des adresses qui font apparaître les boutons Webcams et Plan des pistes. `"webcams": true` signale que `lien` mène déjà aux webcams.
 - **Ouverture et neige du jour** : flux public de SkiRadar, lu en direct par le navigateur du visiteur. Garder la mention et le lien vers skiradar.fr. Les dates de saison sont dans `stations.json` (`saison`), à refaire chaque automne.
 - **Cartes des massifs** : relief ombré de l'IGN, chargé par le navigateur du visiteur. S'il ne répond pas, la carte reste lisible sans relief.
@@ -30,6 +30,7 @@ Créer une clé sur https://portail-api.meteofrance.fr (API « Données Publique
 - **Page laissée ouverte** : au retour sur la page, les données sont relues et la date est recalculée.
 - **Dépôt pendant la surveillance** : le script voit la nouvelle version sous 5 minutes et la met en ligne.
 - **Page station** : météo d'Open-Meteo, gratuite tant que le site n'a ni publicité ni abonnement. Fonds de carte de l'IGN, pistes d'OpenSnowMap : garder les mentions affichées sur la carte. `leaflet.js` et `leaflet.css` (Leaflet 1.9.4, licence BSD) affichent la carte.
+- **Neige fraîche dans la note** : `tombee` cherche la dernière grosse chute dans les 7 derniers jours du BRA (`PETIT` 5 cm par jour, `GROSSE` 20 cm au total) et `FRA` la fait baisser avec l'âge. Les boutons 24 h à 7 jours de l'accueil ne changent que l'affichage de la neige tombée, plus la note.
 - **Neige des 3 jours** : le BRA mesure par tranches de 24 h, de 7 h à 7 h. Pour une sortie le jeudi, le site additionne lundi, mardi et mercredi, soit la neige tombée jusqu'au jeudi 7 h.
 - **Horaires** : lignes `cron` de `.github/workflows/bulletins.yml`, en heure UTC. GitHub peut les retarder ou en sauter : un seul départ entre midi et 21 h 30 suffit, le script surveille ensuite les parutions toutes les 5 minutes jusqu'au dernier bulletin.
 - **Style 1979** : seul design du site. Tout est dans le bloc `[data-style="1979"]` de la page. Dessins originaux : ne pas y mettre d'image, de musique ni de portrait du film. Ne jamais y changer les couleurs de risque ni les consignes de sécurité.
