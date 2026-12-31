@@ -506,12 +506,12 @@
    "code": 6,
    "nom": "Haute-Tarentaise",
    "chaine": "an",
-   "jour": "2026-12-31",
-   "parution": "2026-12-30T15:44:00",
-   "risque": 3,
-   "risque_texte": "2 puis 3 à toutes les altitudes",
-   "risque_j2": 3,
-   "j2_texte": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Fort cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces fortes chutes ventées.",
+   "jour": "2027-01-01",
+   "parution": "2026-12-31T16:07:00",
+   "risque": 4,
+   "risque_texte": "3 puis 4 à toutes les altitudes",
+   "risque_j2": 4,
+   "j2_texte": "Poursuite des chutes de neige toute la journée mais avec des intensités de plus en plus faibles. Fort risque de départs spontanées pendant les chutes avec quelques enjeux routiers pouvant être atteint ou approcher en cours de journée au dessus de 1500m.",
    "eviter": [
     "N",
     "NE",
@@ -523,23 +523,18 @@
     "NO"
    ],
    "tranches": [
-    "2",
+    "3",
     "",
     "",
     ""
    ],
    "situations": [
     "Neige fraîche",
-    "Couche fragile persistante"
+    "Neige soufflée"
    ],
-   "neige24": 12,
-   "neige72": 12,
+   "neige24": 20,
+   "neige72": 30,
    "neige": [
-    [
-     "2026-12-24",
-     0.0,
-     0.0
-    ],
     [
      "2026-12-25",
      0.0,
@@ -567,41 +562,46 @@
     ],
     [
      "2026-12-30",
-     10.0,
+     5.0,
      15.0
     ],
     [
      "2026-12-31",
      15.0,
-     20.0
+     25.0
+    ],
+    [
+     "2027-01-01",
+     40.0,
+     50.0
     ]
    ],
    "neige_alti": 1800.0,
-   "vent_jour": 45.0,
-   "vent_hier": 20.0,
-   "vent": 45.0,
+   "vent_jour": 70.0,
+   "vent_hier": 45.0,
+   "vent": 70.0,
    "vent_veille": true,
-   "iso": 2100.0,
-   "ciel": 0.2,
-   "vent_haut": 65.0,
+   "iso": 1800.0,
+   "ciel": 0.15,
+   "vent_haut": 90.0,
    "vent_haut_alti": 3500.0,
    "vent_alti": 2500.0,
-   "base": 100.0,
+   "base": 115.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/6.pdf?20261230154400",
+   "pdf": "pdf/6.pdf?20261231160700",
    "pdf_attendu": null,
    "matin": [
-    80.0,
-    45.0
+    4.0,
+    60.0
    ],
    "aprem": [
-    80.0,
-    45.0
+    63.0,
+    70.0
    ],
-   "resume": "Départs spontanés : Rares départs en cours/fin  de journée quand le cumul deviendra critique\nDéclenchements skieurs : Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
-   "stabilite": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques\n\nDéclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(20/40 cm de val d'Isère à la Rosière attendu à 2000m d'ici jeudi minuit)  Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin  après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en  tous versants  en cours de journée et surtout soirée avec l'intensification  des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 le matin possible taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps  puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent )  On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
-   "qualite": "Enneigement : Correct pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes.\n\nLimites skiables : en nord dès 1300/1400 m  En sud, plutôt 1600 m.\n \nQualité de la neige : Ce jeudi matin on trouvera une saupoudrage  de fraiche dès 1300m,  5/10 cm à 1500m et 15/20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30/35cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en Nord-Ouest à Nord-Est abrité du vent  où elle reposera sur de la vielle poudre (couche fragile)",
-   "meteo": "Chute de neige dans la nuit, puis jeudi  en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi"
+   "resume": "Départs spontanés : En fin de journée une fois les forts cumuls atteint\nDéclenchements skieurs : Plaques réactives en place dès le matin",
+   "stabilite": "Risque 3 accidentel en journée devenant un risque 4 naturel en soirée et nuit suivante avec les forts cumuls attendus apporté par la tempête Eric\n\nDéclenchements provoqués : Quelques  plaques en place formées par les chutes et le vent de ces dernières heures. Ces nouvelles plaques très réactives au passage d'un skieur se  trouvent  plutôt en versant  Est, Nord Est, et Nord. Elles sont assez dures dans les secteurs les plus ventés proche des crêtes et plus friables et d'aspect poudreux en dessous en milieu de pente. Les cassures commencent à être conséquente avec  30 à 50 cm dès ce vendredi matin donnant des Tailles 1 à 2 suivant la bonne étendue ou non de la propagation des cassures.  Les fortes chutes ventées arrivant en début d'après midi vont faire grossir ces plaques et en former de nouvelles.   \nDéparts spontanés : Peu probable  en matinée pendant la période sans précipitations. Par contre ensuite avec l'arrivée de la tempête Eric et ses fortes chutes de neige ( jusqu'à 7cm/h en fin d'après midi) les cumuls critiques de neige fraiche vont vite être atteint et ce dès le début de soirée donnant les premières avalanches spontanées de poudreuse dans les pentes et couloir raides.  Taille 2  puis  3 en soirée de vendredi. En soirée et nuit de vendredi à samedi  le risque devient alors Fort (risque 4) avec des routes d'altitude qui pourraient commencer à être touchées ou approchées au dessus de 1500m .",
+   "qualite": "Enneigement : Bon pour la saison au dessus de 1500m, faible en dessous même si blanc vendredi matin dès 800m. Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes.\n\nLimites skiables : en nord dès 1400 m . En sud, plutôt 1500/1600 m.\n \nQualité de la neige : Ce vendredi matin on trouvera une saupoudrage  de fraiche dès 800/1000m,  10/15 cm à 1500m et une bonne couche de poudre dans les zones protégées en bordure des arbres. Au dessus de la limite des arbres neige beaucoup plus travaillée par le vent avec de grosses accumulations et congères sous le vent et quelques coins bien pelés par ailleurs.   Avec les fortes chutes attendues dans l'après midi et soirée la neige va devenir profonde et lourde .",
+   "meteo": "Chute de neige modéré cette nuit puis accalmie ce vendredi matin  avant l'arrivée de la tempête en début d'après midi et ses fortes chutes et fortes rafales"
   },
   {
    "code": 7,
@@ -907,12 +907,12 @@
    "code": 10,
    "nom": "Vanoise",
    "chaine": "an",
-   "jour": "2026-12-31",
-   "parution": "2026-12-30T15:44:00",
-   "risque": 3,
-   "risque_texte": "2 puis 3 à toutes les altitudes",
+   "jour": "2027-01-01",
+   "parution": "2026-12-31T16:07:00",
+   "risque": 4,
+   "risque_texte": "3 puis 4 à toutes les altitudes",
    "risque_j2": 4,
-   "j2_texte": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Fort cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces fortes chutes ventées.",
+   "j2_texte": "Poursuite des chutes de neige toute la journée mais avec des intensités de plus en plus faibles. Fort risque de départs spontanées pendant les chutes avec quelques enjeux routiers pouvant être atteint ou approcher en cours de journée au dessus de 1500m.",
    "eviter": [
     "N",
     "NE",
@@ -924,23 +924,18 @@
     "NO"
    ],
    "tranches": [
-    "2",
+    "3",
     "",
     "",
     ""
    ],
    "situations": [
     "Neige fraîche",
-    "Couche fragile persistante"
+    "Neige soufflée"
    ],
-   "neige24": 12,
-   "neige72": 12,
+   "neige24": 14,
+   "neige72": 26,
    "neige": [
-    [
-     "2026-12-24",
-     0.0,
-     0.0
-    ],
     [
      "2026-12-25",
      0.0,
@@ -973,36 +968,41 @@
     ],
     [
      "2026-12-31",
-     20.0,
-     30.0
+     7.0,
+     20.0
+    ],
+    [
+     "2027-01-01",
+     40.0,
+     50.0
     ]
    ],
    "neige_alti": 1800.0,
-   "vent_jour": 50.0,
-   "vent_hier": 30.0,
-   "vent": 50.0,
+   "vent_jour": 85.0,
+   "vent_hier": 50.0,
+   "vent": 85.0,
    "vent_veille": true,
-   "iso": 2200.0,
-   "ciel": 0.2,
-   "vent_haut": 65.0,
+   "iso": 1800.0,
+   "ciel": 0.15,
+   "vent_haut": 110.0,
    "vent_haut_alti": 3500.0,
    "vent_alti": 2500.0,
-   "base": 80.0,
+   "base": 90.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/10.pdf?20261230154400",
+   "pdf": "pdf/10.pdf?20261231160700",
    "pdf_attendu": null,
    "matin": [
-    80.0,
-    50.0
+    4.0,
+    75.0
    ],
    "aprem": [
-    80.0,
-    40.0
+    63.0,
+    85.0
    ],
-   "resume": "Départs spontanés : Rares départs en cours/fin  de journée quand le cumul deviendra critique\nDéclenchements skieurs : Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
-   "stabilite": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques\n\nDéclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(20/30 cm attendu à 2000m d'ici jeudi minuit)  Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin  après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en  tous versants  en cours de journée et surtout soirée avec l'intensification  des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 le matin possible taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps  puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent )  On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
-   "qualite": "Enneigement : Bon pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes.\n\nLimites skiables : en nord dès 1300/1400 m  En sud, plutôt 1600 m.\n \nQualité de la neige : Ce jeudi matin on trouvera une saupoudrage  de fraiche dès 1300m,  5/10 cm à 1500m et 15/20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en Nord-Ouest à Nord-Est abrité du vent  où elle reposera sur de la vielle poudre (couche fragile)",
-   "meteo": "Chute de neige dans la nuit, puis jeudi  en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi"
+   "resume": "Départs spontanés : En fin de journée une fois les forts cumuls atteint\nDéclenchements skieurs : Plaques réactives en place dès le matin",
+   "stabilite": "Risque 3 accidentel en journée devenant un risque 4 naturel en soirée et nuit suivante avec les forts cumuls attendus apporté par la tempête Eric\n\nDéclenchements provoqués : Quelques  plaques en place formées par les chutes et le vent de ces dernières heures. Ces nouvelles plaques très réactives au passage d'un skieur se  trouvent  plutôt en versant  Est, Nord Est, et Nord. Elles sont assez dures dans les secteurs les plus ventés proche des crêtes et plus friables et d'aspect poudreux en dessous en milieu de pente. Les cassures commencent à être conséquente avec  30 à 50 cm dès ce vendredi matin donnant des Tailles 1 à 2 suivant la bonne étendue ou non de la propagation des cassures.  Les fortes chutes ventées arrivant en début d'après midi vont faire grossir ces plaques et en former de nouvelles.   \nDéparts spontanés : Peu probable  en matinée pendant la période sans précipitations. Par contre ensuite avec l'arrivée de la tempête Eric et ses fortes chutes de neige ( jusqu'à 7cm/h en fin d'après midi) les cumuls critiques de neige fraiche vont vite être atteint et ce dès le début de soirée donnant les premières avalanches spontanées de poudreuse dans les pentes et couloir raides.  Taille 2  puis  3 en soirée de vendredi. En soirée et nuit de vendredi à samedi  le risque devient alors Fort (risque 4) avec des routes d'altitude qui pourraient commencer à être touchées ou approchées au dessus de 1500m .",
+   "qualite": "Enneigement : Bon pour la saison au dessus de 1500m, faible en dessous même si blanc vendredi matin dès 800m. Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes.\n\nLimites skiables : en nord dès 1400 m . En sud, plutôt 1500/1600 m.\n \nQualité de la neige : Ce vendredi matin on trouvera une saupoudrage  de fraiche dès 800/1000m,  10/15 cm à 1500m et une bonne couche de poudre dans les zones protégées en bordure des arbres. Au dessus de la limite des arbres neige beaucoup plus travaillée par le vent avec de grosses accumulations et congères sous le vent et quelques coins bien pelés par ailleurs.   Avec les fortes chutes attendues dans l'après midi et soirée la neige va devenir profonde et lourde .",
+   "meteo": "Chute de neige modéré cette nuit puis accalmie ce vendredi matin  avant l'arrivée de la tempête en début d'après midi et ses fortes chutes et fortes rafales"
   },
   {
    "code": 11,
@@ -2815,6 +2815,107 @@
    "meteo": "Chute de neige dans la nuit, puis jeudi  en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi"
   },
   {
+   "code": 6,
+   "nom": "Haute-Tarentaise",
+   "chaine": "an",
+   "jour": "2026-12-31",
+   "parution": "2026-12-30T15:44:00",
+   "risque": 3,
+   "risque_texte": "2 puis 3 à toutes les altitudes",
+   "risque_j2": 3,
+   "j2_texte": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Fort cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces fortes chutes ventées.",
+   "eviter": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+   ],
+   "tranches": [
+    "2",
+    "",
+    "",
+    ""
+   ],
+   "situations": [
+    "Neige fraîche",
+    "Couche fragile persistante"
+   ],
+   "neige24": 12,
+   "neige72": 12,
+   "neige": [
+    [
+     "2026-12-24",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-25",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-27",
+     1.0,
+     2.0
+    ],
+    [
+     "2026-12-28",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-29",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-30",
+     10.0,
+     15.0
+    ],
+    [
+     "2026-12-31",
+     15.0,
+     20.0
+    ]
+   ],
+   "neige_alti": 1800.0,
+   "vent_jour": 45.0,
+   "vent_hier": 20.0,
+   "vent": 45.0,
+   "vent_veille": true,
+   "iso": 2100.0,
+   "ciel": 0.2,
+   "vent_haut": 65.0,
+   "vent_haut_alti": 3500.0,
+   "vent_alti": 2500.0,
+   "base": 100.0,
+   "base_alti": 2000.0,
+   "pdf": null,
+   "pdf_attendu": null,
+   "matin": [
+    80.0,
+    45.0
+   ],
+   "aprem": [
+    80.0,
+    45.0
+   ],
+   "resume": "Départs spontanés : Rares départs en cours/fin  de journée quand le cumul deviendra critique\nDéclenchements skieurs : Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
+   "stabilite": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques\n\nDéclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(20/40 cm de val d'Isère à la Rosière attendu à 2000m d'ici jeudi minuit)  Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin  après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en  tous versants  en cours de journée et surtout soirée avec l'intensification  des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 le matin possible taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps  puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent )  On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
+   "qualite": "Enneigement : Correct pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes.\n\nLimites skiables : en nord dès 1300/1400 m  En sud, plutôt 1600 m.\n \nQualité de la neige : Ce jeudi matin on trouvera une saupoudrage  de fraiche dès 1300m,  5/10 cm à 1500m et 15/20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30/35cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en Nord-Ouest à Nord-Est abrité du vent  où elle reposera sur de la vielle poudre (couche fragile)",
+   "meteo": "Chute de neige dans la nuit, puis jeudi  en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi"
+  },
+  {
    "code": 9,
    "nom": "Maurienne",
    "chaine": "an",
@@ -2912,6 +3013,107 @@
    "resume": "Départs spontanés : Rares départs en cours/fin  de journée quand le cumul deviendra critique\nDéclenchements skieurs : Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
    "stabilite": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques\n\nDéclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(15/30 cm attendu  d''est en ouest à 2000m d'ici jeudi minuit)  Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin  après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en  tous versants  en cours de journée et surtout soirée avec l'intensification  des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 en cours de journée rare taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps  puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent )  On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
    "qualite": "Enneigement : Correct  pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes.\n\nLimites skiables : en nord dès 1300/1400 m  En sud, plutôt 1600 m.\n \nQualité de la neige : Ce jeudi matin on trouvera une saupoudrage  de fraiche dès 1300m,  5/10 cm à 1500m et 15/20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en de rares pentes  Nord-Ouest à Nord-Est abrité du vent  où elle reposera sur de la vielle poudre (couche fragile)",
+   "meteo": "Chute de neige dans la nuit, puis jeudi  en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi"
+  },
+  {
+   "code": 10,
+   "nom": "Vanoise",
+   "chaine": "an",
+   "jour": "2026-12-31",
+   "parution": "2026-12-30T15:44:00",
+   "risque": 3,
+   "risque_texte": "2 puis 3 à toutes les altitudes",
+   "risque_j2": 4,
+   "j2_texte": "Une tempête (vent fort à très fort) et fortes chutes de neige arrive en mi journée et se prolonge jusqu'au samedi. Fort cumul attendu samedi matin avec de grandes disparités due au vent. Forte augmentation du risque spontané à prévoir sous ces fortes chutes ventées.",
+   "eviter": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+   ],
+   "tranches": [
+    "2",
+    "",
+    "",
+    ""
+   ],
+   "situations": [
+    "Neige fraîche",
+    "Couche fragile persistante"
+   ],
+   "neige24": 12,
+   "neige72": 12,
+   "neige": [
+    [
+     "2026-12-24",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-25",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-27",
+     2.0,
+     5.0
+    ],
+    [
+     "2026-12-28",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-29",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-30",
+     10.0,
+     15.0
+    ],
+    [
+     "2026-12-31",
+     20.0,
+     30.0
+    ]
+   ],
+   "neige_alti": 1800.0,
+   "vent_jour": 50.0,
+   "vent_hier": 30.0,
+   "vent": 50.0,
+   "vent_veille": true,
+   "iso": 2200.0,
+   "ciel": 0.2,
+   "vent_haut": 65.0,
+   "vent_haut_alti": 3500.0,
+   "vent_alti": 2500.0,
+   "base": 80.0,
+   "base_alti": 2000.0,
+   "pdf": null,
+   "pdf_attendu": null,
+   "matin": [
+    80.0,
+    50.0
+   ],
+   "aprem": [
+    80.0,
+    40.0
+   ],
+   "resume": "Départs spontanés : Rares départs en cours/fin  de journée quand le cumul deviendra critique\nDéclenchements skieurs : Nombreuses nouvelles plaques en formations dès cette nuit de mercredi à jeudi pour les premières.",
+   "stabilite": "Nouvelle chute de neige ventée engendrant une forte augmentation du risque de plaques\n\nDéclenchements provoqués : Nouvelles plaques en formation au fil des chutes de neige attendues ce mercredi soir et journée de jeudi.(20/30 cm attendu à 2000m d'ici jeudi minuit)  Les quelques versants encore poudreux, et donc future couche fragile, ce mercredi à savoir les pentes NE à NO à l'abri du vent vont être les premiers à être plaqué dès ce jeudi matin  après les chutes peu ventées de la nuit. Ensuite avec de nouvelles chutes de plus en plus ventées de nouvelles plaques vont se former en un peu en  tous versants  en cours de journée et surtout soirée avec l'intensification  des chutes. Déclenchement faciles sur des épaisseurs de cassure augmentant en cours de journée pour dépasser les 50 cm en fin de journée/soirée. Taille 1 à 2 le matin possible taille 3 en fin journée. \nDéparts spontanés : Peu probable dans un premier temps  puis là aussi au fur et à mesure que les accumulations vont se faire (par nouvelle chute mais aussi simple transport par le vent )  On pourra avoir les premiers départs spontanés dans les pentes raides en neige poudreuse avec ou sans cassure linéaire. Taille 1 à 2.",
+   "qualite": "Enneigement : Bon pour la saison au dessus de 1600m, faible en dessous . Les cumuls des jours à venir devraient arranger tout ça y compris aux plus basses altitudes.\n\nLimites skiables : en nord dès 1300/1400 m  En sud, plutôt 1600 m.\n \nQualité de la neige : Ce jeudi matin on trouvera une saupoudrage  de fraiche dès 1300m,  5/10 cm à 1500m et 15/20 cm au dessus de 2000m . Au fil des chutes le cumul de fraiche pourrait dépasser les 30cm dès 2000m en cours de journée. Cette neige fraiche reposera sur un fond dur (venté ou crouté) sauf en Nord-Ouest à Nord-Est abrité du vent  où elle reposera sur de la vielle poudre (couche fragile)",
    "meteo": "Chute de neige dans la nuit, puis jeudi  en mi journée et soirée, courte accalmie entre . Peu venté cette nuit puis vent soutenu dès ce jeudi midi"
   },
   {
@@ -4211,6 +4413,13 @@
     45.0,
     20.0,
     2100.0
+   ],
+   "2027-01-01": [
+    4,
+    115.0,
+    70.0,
+    45.0,
+    1800.0
    ]
   },
   "7": {
@@ -4394,6 +4603,13 @@
     50.0,
     30.0,
     2200.0
+   ],
+   "2027-01-01": [
+    4,
+    90.0,
+    85.0,
+    50.0,
+    1800.0
    ]
   },
   "11": {
