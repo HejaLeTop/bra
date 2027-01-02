@@ -386,7 +386,7 @@
    "vent_alti": 1500.0,
    "base": 110.0,
    "base_alti": 1500.0,
-   "pdf": null,
+   "pdf": "pdf/4.pdf?20270102153900",
    "pdf_attendu": null,
    "matin": [
     80.0,
@@ -406,7 +406,7 @@
    "nom": "Beaufortain",
    "chaine": "an",
    "jour": "2027-01-03",
-   "parution": "2027-01-02T16:34:00",
+   "parution": "2027-01-02T16:41:00",
    "risque": 4,
    "risque_texte": "4 à toutes les altitudes",
    "risque_j2": 3,
@@ -486,7 +486,7 @@
    "vent_alti": 2000.0,
    "base": 220.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/5.pdf?20270102163400",
+   "pdf": "pdf/5.pdf?20270102164100",
    "pdf_attendu": null,
    "matin": [
     81.0,
@@ -497,7 +497,7 @@
     15.0
    ],
    "resume": "Départs spontanés : Quelques départs linéaires. Rare très grande avalanche possible.\nDéclenchements skieurs : Nombreuses instabilités réactives.",
-   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\nLe risque de déclenchement est bien plus faible sous 1400 m, car la neige a été partiellement humidifiée et regelée, inhibant les instabilités.\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est d'altitude.",
+   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est d'altitude.",
    "qualite": "Enneigement : Bon pour la saison grâce aux chutes récentes, très bon au delà de 1800 m.\n\nLimites skiables : à toute altitude, tant qu'on évite les champs de pierres.\n \nQualité de la neige : Neige récente dès les basses altitudes. Épaisse couche de neige meuble, croissante avec l'altitude : 60/80 cm à 1500 m, 90/120 cm vers 2000 m; au-delà le vent a redistribué et travaillé la neige, on trouve donc de très épaisses accumulations.",
    "meteo": "De faibles averses de neige se bloquent sur le relief. Les éclaircies sont généreuses en vallées dès le matin, il faut attendre la fin d'après-midi en montagne."
   },
@@ -506,7 +506,7 @@
    "nom": "Haute-Tarentaise",
    "chaine": "an",
    "jour": "2027-01-03",
-   "parution": "2027-01-02T16:34:00",
+   "parution": "2027-01-02T16:41:00",
    "risque": 4,
    "risque_texte": "4 à toutes les altitudes",
    "risque_j2": 3,
@@ -586,7 +586,7 @@
    "vent_alti": 2500.0,
    "base": 170.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/6.pdf?20270102163400",
+   "pdf": "pdf/6.pdf?20270102164100",
    "pdf_attendu": null,
    "matin": [
     81.0,
@@ -597,7 +597,7 @@
     10.0
    ],
    "resume": "Départs spontanés : Quelques départs linéaires. Rare très grande avalanche possible.\nDéclenchements skieurs : Nombreuses instabilités réactives.",
-   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\nLe risque de déclenchement est bien plus faible sous 1400 m, car la neige a été partiellement humidifiée et regelée, inhibant les instabilités.\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est d'altitude.",
+   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est d'altitude.",
    "qualite": "Enneigement : Bon pour la saison grâce aux chutes récentes, très bon au delà de 1800 m.\n\nLimites skiables : à toute altitude, tant qu'on évite les champs de pierres.\n \nQualité de la neige : Neige récente dès les basses altitudes. Épaisse couche de neige meuble, croissante avec l'altitude : 60/80 cm à 1500 m, 90/120 cm vers 2000 m; au-delà le vent a redistribué et travaillé la neige, on trouve donc de très épaisses accumulations.",
    "meteo": "De faibles averses de neige se bloquent sur le relief. Les éclaircies sont généreuses en vallées dès le matin, il faut attendre la fin d'après-midi en montagne."
   },
@@ -806,7 +806,7 @@
    "nom": "Maurienne",
    "chaine": "an",
    "jour": "2027-01-03",
-   "parution": "2027-01-02T16:34:00",
+   "parution": "2027-01-02T16:41:00",
    "risque": 4,
    "risque_texte": "4 à toutes les altitudes",
    "risque_j2": 3,
@@ -886,7 +886,7 @@
    "vent_alti": 2000.0,
    "base": 130.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/9.pdf?20270102163400",
+   "pdf": "pdf/9.pdf?20270102164100",
    "pdf_attendu": null,
    "matin": [
     81.0,
@@ -897,7 +897,7 @@
     15.0
    ],
    "resume": "Départs spontanés : Quelques départs linéaires. Rare très grande avalanche possible.\nDéclenchements skieurs : Nombreuses instabilités réactives.",
-   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\nLe risque de déclenchement est bien plus faible sous 1400 m, car la neige a été partiellement humidifiée et regelée, inhibant les instabilités.\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est d'altitude.",
+   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est d'altitude.",
    "qualite": "Enneigement : Bon pour la saison grâce aux chutes récentes, très bon au delà de 1800 m.\n\nLimites skiables : dès 1000/1200 m tant qu'on évite les champs de pierres.\n \nQualité de la neige : Neige récente dès les basses altitudes. Épaisse couche de neige meuble, croissante avec l'altitude : 60/80 cm à 1500 m, 90/120 cm vers 2000 m; au-delà le vent a redistribué et travaillé la neige, on trouve donc de très épaisses accumulations.",
    "meteo": "De faibles averses de neige se bloquent sur le relief. Les éclaircies sont généreuses en vallées dès le matin, il faut attendre la fin d'après-midi en montagne."
   },
@@ -906,7 +906,7 @@
    "nom": "Vanoise",
    "chaine": "an",
    "jour": "2027-01-03",
-   "parution": "2027-01-02T16:34:00",
+   "parution": "2027-01-02T16:41:00",
    "risque": 4,
    "risque_texte": "4 à toutes les altitudes",
    "risque_j2": 3,
@@ -986,7 +986,7 @@
    "vent_alti": 2500.0,
    "base": 140.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/10.pdf?20270102163400",
+   "pdf": "pdf/10.pdf?20270102164100",
    "pdf_attendu": null,
    "matin": [
     81.0,
@@ -997,7 +997,7 @@
     25.0
    ],
    "resume": "Départs spontanés : Quelques départs linéaires. Rare très grande avalanche possible.\nDéclenchements skieurs : Nombreuses instabilités réactives.",
-   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\nLe risque de déclenchement est bien plus faible sous 1400 m, car la neige a été partiellement humidifiée et regelée, inhibant les instabilités.\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est d'altitude.",
+   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est d'altitude.",
    "qualite": "Enneigement : Bon pour la saison grâce aux chutes récentes, très bon au delà de 1800 m.\n\nLimites skiables : dès 1000m tant qu'on évite les champs de pierres.\n \nQualité de la neige : Neige récente dès les basses altitudes. Épaisse couche de neige meuble, croissante avec l'altitude : 50/70cm à 1500 m, 80/100 cm vers 2000 m (un peu moins secteur 3V); au-delà le vent a redistribué et travaillé la neige, on trouve donc de très épaisses accumulations.",
    "meteo": "De faibles averses de neige se bloquent sur le relief. Les éclaircies sont généreuses en vallées dès le matin, il faut attendre la fin d'après-midi en montagne."
   },
@@ -1006,7 +1006,7 @@
    "nom": "Haute-Maurienne",
    "chaine": "an",
    "jour": "2027-01-03",
-   "parution": "2027-01-02T16:34:00",
+   "parution": "2027-01-02T16:41:00",
    "risque": 4,
    "risque_texte": "4 à toutes les altitudes",
    "risque_j2": 3,
@@ -1086,7 +1086,7 @@
    "vent_alti": 2500.0,
    "base": 100.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/11.pdf?20270102163400",
+   "pdf": "pdf/11.pdf?20270102164100",
    "pdf_attendu": null,
    "matin": [
     2.0,
@@ -1097,7 +1097,7 @@
     35.0
    ],
    "resume": "Départs spontanés : Quelques départs linéaires. Rare très grande avalanche possible.\nDéclenchements skieurs : Nombreuses instabilités réactives.",
-   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\nLe risque de déclenchement est bien plus faible sous 1400 m, car la neige a été partiellement humidifiée et regelée, inhibant les instabilités.\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est à Sud; dans ce cas, le fond de vallée peut-être atteint.",
+   "stabilite": "La tempête Eric laisse un manteau épais, rendu très instable par le vent ce samedi.\n\nDéclenchements provoqués : nombreuses plaques, formées par le vent de Nord-Ouest entre samedi après-midi et dimanche matin. Elles sont réactives, majoritairement d'aspect poudreux, bien que parfois plus de denses près des crêtes. On les trouve même loin des crêtes, notamment dans les milieux/bas de pentes, et en forêt clairsemée. L'épaisseur mobilisable est très conséquente suite aux récentes chutes de neige remarquables. Avalanches de taille 2 à 3 (moyenne à grande).\n\nDéparts spontanés : de samedi après-midi à dimanche matin, quelques départs spontanées de plaques sont attendus à cause du transport de neige par le vent. Ils deviennent moins probables en cours de journée de dimanche lorsque le vent faiblit. On attend des avalanches de taille 2 à 3 (moyenne à grande), avec aérosol, et pouvant traverser des zones peu pentues. Une taille 4 (très grande) est possible, surtout en versant Est à Sud; dans ce cas, le fond de vallée peut-être atteint.",
    "qualite": "Enneigement : Correct pour la saison grâce aux chutes récentes, bon au delà de 1800 m.\n\nLimites skiables : à toute altitude, tant qu'on évite les champs de pierres.\n\nQualité de la neige : Neige récente dès les basses altitudes. Épaisse couche de neige meuble, croissante avec l'altitude : 40/50 cm à 1500 m, 60/70 cm vers 2000 m; au-delà le vent a redistribué et travaillé la neige, on trouve donc de très épaisses accumulations.",
    "meteo": "Relief encore souvent pris par les nuages, quelques flocons. Les éclaircies reviennent."
   },
@@ -2094,7 +2094,7 @@
    "vent_alti": 2000.0,
    "base": 100.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/21.pdf?20270102160500",
+   "pdf": null,
    "pdf_attendu": null,
    "matin": [
     0.0,
