@@ -2004,12 +2004,12 @@
    "code": 21,
    "nom": "Ubaye",
    "chaine": "as",
-   "jour": "2027-01-02",
-   "parution": "2027-01-01T16:03:00",
+   "jour": "2027-01-03",
+   "parution": "2027-01-02T16:05:00",
    "risque": 4,
    "risque_texte": "4 à toutes les altitudes",
    "risque_j2": 4,
-   "j2_texte": "Maintien d'un risque accidentel fort avec toujours de nombreuses plaques épaisses faciles à déclencher dans la neige récente.",
+   "j2_texte": "Lente stabilisation. Nombreuses instabilités encore facilement déclenchables et très volumineuses en altitude. Maintien probable en indice de risque fort.",
    "eviter": [
     "N",
     "NE",
@@ -2027,16 +2027,12 @@
     ""
    ],
    "situations": [
-    "Neige fraîche"
+    "Neige fraîche",
+    "Neige soufflée"
    ],
-   "neige24": 50,
-   "neige72": 68,
+   "neige24": 22,
+   "neige72": 78,
    "neige": [
-    [
-     "2026-12-26",
-     0.0,
-     0.0
-    ],
     [
      "2026-12-27",
      0.0,
@@ -2069,47 +2065,52 @@
     ],
     [
      "2027-01-02",
-     10.0,
-     15.0
+     15.0,
+     30.0
+    ],
+    [
+     "2027-01-03",
+     0.0,
+     0.0
     ]
    ],
    "neige_alti": 1800.0,
-   "vent_jour": 50.0,
-   "vent_hier": 50.0,
-   "vent": 50.0,
+   "vent_jour": 60.0,
+   "vent_hier": 55.0,
+   "vent": 60.0,
    "vent_veille": true,
-   "iso": 1400.0,
-   "ciel": 0.1,
+   "iso": 900.0,
+   "ciel": 1.0,
    "vent_haut": 75.0,
    "vent_haut_alti": 3000.0,
    "vent_alti": 2000.0,
-   "base": 50.0,
+   "base": 100.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/21.pdf?20270101160300",
+   "pdf": "pdf/21.pdf?20270102160500",
    "pdf_attendu": null,
    "matin": [
-    63.0,
-    30.0
+    0.0,
+    45.0
    ],
    "aprem": [
-    81.0,
-    50.0
+    0.0,
+    15.0
    ],
-   "resume": "Départs spontanés : nombreux départs volumineux le matin, se raréfiant l'après-midi mais restant possible avec le transport par le vent. \nDéclenchements skieurs : Nombreuses plaques épaisses dans la neige fraiches, possibles en toutes orientations.",
-   "stabilite": "FORTE CRUE AVALANCHEUSE EN MATINÉE AVEC DE NOMBREUX DÉPARTS VOLUMINEUX. \n\nDéparts spontanés : nombreux départs ponctuels pendant les chutes possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, même à basse altitude. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nDes routes ou infrastructures de montagne peuvent être touchés en altitude, notamment au sud du massif. \nL'après-midi les départs spontanés se raréfient avec l'arrêt des précipitations, mais reste possibles en lien avec le transport par le vent de nord-ouest. \n\nDéclenchements provoqués :  nombreuses plaques très instables en place dans l'épaisse couche de neige fraiche, possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, dès 1600/1700 m en Ubacs. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations.\nPlaques d'aspect friable difficiles à détecter en général, plus évidentes dans les zones d'accumulations proches des crêtes.",
-   "qualite": "Qualification de l'enneigement : devenant excédentaire à toutes altitude avec les importantes chutes de neige. \nDonnées observées le 01/01 à 12h : 109 cm à la Nivôse de Restefond à 2550 m, 44 cm en versant sud au-dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : possible dès les fonds de vallées mais sans sous couche sous 1500/1600 m en versant nord, 1900/2000 m en sud.\n\nÉtat de la neige de surface : 50 à 80 cm de neige récente, reposant généralement sur un fond dur, excepté dans certaines combes nords abritées du vent ou la couche de neige meuble est encore plus importante. Neige fortement travaillé par le vent à proximité des crêtes.",
-   "meteo": "Chutes de neige encore soutenues le matin, s'atténuant à partir de la mi-journée avec le retour d'éclaircies."
+   "resume": "Départs spontanés : Nombreux sous l'effet du vent, de grande taille à haute altitude\nDéclenchements skieurs : Nombreuses instabilités formées par le vent sur l'épaisse couche de neige fraîche",
+   "stabilite": "MANTEAU NEIGEUX ENCORE TRÈS INSTABLE, DÉPARTS POTENTIELLEMENT TRÈS VOLUMINEUX\n\nDéparts spontanés : nombreux départs de taille moyenne à grande (taille 2 à 3), pilotés par le vent de nord. Une très grande avalanche (taille 4) ne peut être exclue en cas de départ de plaque à vent en couloirs d'avalanches encore remplis de neige fraîche. Le cas échéant, ces très grandes avalanches pourront atteindre des altitudes remarquablement basses compte tenu de l'épais enneigement jusqu'en vallée. Cette activité naturelle tend à diminuer l'après-midi avec le ralentissement du vent et la lente stabilisation de l'épaisse couche de fraîche mobilisable.\n\nDéclenchements provoqués :  manteau neigeux très instable. La plupart des pentes sont concernées, y compris les ubacs de relativement basse altitude, sous 1800 m. Un seul pratiquant peut déclencher une avalanche de taille moyenne à grande, et une avalanche de très grande taille (4) ne peut être exclue dans les ubacs de haute altitude chargés par le vent. Le vent fort de nord-ouest favorise la formation de nombreuses structures de plaques (neige ventée sur neige fraîche) ; dans les orientations nord de haute altitude, une première avalanche mobilisant cette neige récente peut solliciter en cascade une couche fragile enfouie et engendrer une avalanche de taille 4.",
+   "qualite": "Qualification de l'enneigement : largement excédentaire à toute altitude avec les importantes chutes de neige récente.\nDonnées observées: 160 cm à la Nivôse de Restefond à 2550 m, 95 cm à Pra Loup et au Sauze vers 2000 m, 90 cm versant sud au-dessus de Larche à 2270 m, 30 cm en fond de vallée à Barcelonnette.\n\nLimites de l'enneigement skiable : dès les fonds de vallées, peu ou pas de sous-couche sous 1900/2000 m en versant ensoleillé.\n\nÉtat de la neige de surface : 30 à 50 cm de neige récente dès les fonds de vallée où elle s'est un peu alourdie, 50 à 80 cm dès 1800/2000 m. Restée légère en forêts et dans les combes abritées du vent, plus souvent densifiée par le vent près des crêtes. La neige se tasse au soleil dans les adrets raides de moyenne altitude.",
+   "meteo": "Ensoleillé, très froid en altitude, isotherme -10°C à 2500 m, ressenti glacial avec le vent."
   },
   {
    "code": 22,
    "nom": "Haut-Var Haut-Verdon",
    "chaine": "as",
-   "jour": "2027-01-02",
-   "parution": "2027-01-01T16:03:00",
+   "jour": "2027-01-03",
+   "parution": "2027-01-02T16:05:00",
    "risque": 4,
    "risque_texte": "4 à toutes les altitudes",
    "risque_j2": 4,
-   "j2_texte": "Maintien d'un risque accidentel fort avec toujours de nombreuses plaques épaisses faciles à déclencher dans la neige récente.",
+   "j2_texte": "Lente stabilisation. Nombreuses instabilités encore facilement déclenchables et très volumineuses en altitude, notamment en Haut Verdon. Maintien probable en indice de risque fort.",
    "eviter": [
     "N",
     "NE",
@@ -2127,16 +2128,12 @@
     ""
    ],
    "situations": [
-    "Neige fraîche"
+    "Neige fraîche",
+    "Neige soufflée"
    ],
-   "neige24": 50,
-   "neige72": 69,
+   "neige24": 20,
+   "neige72": 79,
    "neige": [
-    [
-     "2026-12-26",
-     0.0,
-     0.0
-    ],
     [
      "2026-12-27",
      0.0,
@@ -2164,52 +2161,57 @@
     ],
     [
      "2027-01-01",
-     30.0,
+     40.0,
      70.0
     ],
     [
      "2027-01-02",
-     1.0,
-     20.0
+     10.0,
+     30.0
+    ],
+    [
+     "2027-01-03",
+     0.0,
+     0.0
     ]
    ],
    "neige_alti": 1800.0,
-   "vent_jour": 50.0,
+   "vent_jour": 55.0,
    "vent_hier": 50.0,
-   "vent": 50.0,
+   "vent": 55.0,
    "vent_veille": true,
-   "iso": 1700.0,
-   "ciel": 0.1,
-   "vent_haut": 85.0,
+   "iso": 1200.0,
+   "ciel": 1.0,
+   "vent_haut": 70.0,
    "vent_haut_alti": 3000.0,
    "vent_alti": 2000.0,
-   "base": 60.0,
+   "base": 120.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/22.pdf?20270101160300",
+   "pdf": "pdf/22.pdf?20270102160500",
    "pdf_attendu": null,
    "matin": [
-    63.0,
-    30.0
+    0.0,
+    45.0
    ],
    "aprem": [
-    81.0,
-    50.0
+    0.0,
+    35.0
    ],
-   "resume": "Départs spontanés : nombreux départs volumineux le matin, se raréfiant l'après-midi mais restant possible avec le transport par le vent. \nDéclenchements skieurs : Nombreuses plaques épaisses dans la neige fraiches, possibles en toutes orientations.",
-   "stabilite": "FORTE CRUE AVALANCHEUSE EN MATINÉE AVEC DE NOMBREUX DÉPARTS VOLUMINEUX. \n\nDéparts spontanés : nombreux départs ponctuels pendant les chutes possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, même à basse altitude. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes sur le Haut-Verdon où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nDes routes ou infrastructures de montagne peuvent être touchés en altitude, sur le Haut-Verdon et autour d'Estenc. \nL'après-midi les départs spontanés se raréfient avec l'arrêt des précipitations, mais reste possibles en lien avec le transport par le vent de nord-ouest. \n\nDéclenchements provoqués :  nombreuses plaques très instables en place dans l'épaisse couche de neige fraiche, possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, dès 1600/1700 m en Ubacs. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations.\nPlaques d'aspect friable difficiles à détecter en général, plus évidentes dans les zones d'accumulations proches des crêtes.",
-   "qualite": "Qualification de l'enneigement : devenant excédentaire à toutes altitude avec les importantes chutes de neige.\nDonnées observées le 01/01 à 12h : vers 2000 m en fond de vallon, 82 cm dans le Haut-Verdon, 64 cm dans le Haut-Var.\n\nLimites de l'enneigement skiable : possible dès les fonds de vallées sur le Haut-Verdon, à partir de 1400/1500 m sur le Haut-Var, mais sans sous couche sous 1500/1600 m en versant nord, 1900/2000 m en sud.\n\nÉtat de la neige de surface : 30/60 cm de neige récente sur le Haut-Var et jusqu'à 70/90 cm dans le Haut-Verdon, reposant généralement sur un fond dur, excepté dans certaines combes nords abritées du vent ou la couche de neige meuble est encore  plus importante. Neige fortement travaillé par le vent à proximité des crêtes.",
-   "meteo": "Chutes de neige encore soutenues le matin, s'atténuant à partir de la mi-journée avec le retour d'éclaircies."
+   "resume": "Départs spontanés : Nombreux sous l'effet du vent, de grande taille à haute altitude\nDéclenchements skieurs : Nombreuses instabilités formées par le vent sur l'épaisse couche de neige fraîche",
+   "stabilite": "MANTEAU NEIGEUX ENCORE TRÈS INSTABLE, DÉPARTS POTENTIELLEMENT TRÈS VOLUMINEUX\n\nDéparts spontanés : nombreux départs de taille moyenne (taille 2), pilotés par le vent de nord. Des départs de grande taille (taille 3) sont possibles en Haut Verdon, et une très grande avalanche (taille 4) ne peut être exclue en cas de départ de plaque à vent en couloirs d'avalanches encore remplis de neige fraîche. Le cas échéant, ces très grandes avalanches pourront atteindre des altitudes remarquablement basses compte tenu de l'épais enneigement jusqu'en vallée. Cette activité naturelle tend à diminuer l'après-midi avec le ralentissement du vent et la lente stabilisation de l'épaisse couche de fraîche mobilisable.\n\nDéclenchements provoqués :  manteau neigeux très instable, notamment en Haut Verdon. La plupart des pentes sont concernées, y compris les ubacs de relativement basse altitude, sous 1800/2000 m. Un seul pratiquant peut déclencher une avalanche de taille moyenne à grande, et une avalanche de très grande taille (4) ne peut être exclue dans les ubacs de haute altitude chargés par le vent. Le vent fort de nord-ouest favorise la formation de nombreuses structures de plaques (neige ventée sur neige fraîche) ; dans les orientations nord de haute altitude, une première avalanche mobilisant cette neige récente peut solliciter en cascade une couche fragile enfouie et engendrer une avalanche de taille 4.",
+   "qualite": "Qualification de l'enneigement : excédentaire avec les importantes chutes de neige récente, notamment en Haut Verdon.\nDonnées observées: vers 2000 m en fond de vallon, 142 cm dans le Haut-Verdon, 123 cm dans le Haut-Var.\n\nLimites de l'enneigement skiable : dès 1200 m en Haut Verdon et 1400 m en Haut Var,  peu ou pas de sous-couche sous 1900/2000 m en versant ensoleillé.\n\nÉtat de la neige de surface : 30 à 50 cm de neige récente à partir de 1500 m, 50 à 80 cm dès 1800/2000 m en Haut Verdon. Restée légère en forêts et dans les combes abritées du vent, plus souvent densifiée par le vent près des crêtes. La neige se tasse au soleil dans les adrets raides de moyenne altitude.",
+   "meteo": "Ensoleillé, très froid en altitude, isotherme -10°C à 2400 m, ressenti glacial avec le vent."
   },
   {
    "code": 23,
    "nom": "Mercantour",
    "chaine": "as",
-   "jour": "2027-01-02",
-   "parution": "2027-01-01T16:03:00",
+   "jour": "2027-01-03",
+   "parution": "2027-01-02T16:05:00",
    "risque": 3,
-   "risque_texte": "3 à toutes les altitudes",
+   "risque_texte": "2 à l'est, 3",
    "risque_j2": 3,
-   "j2_texte": "Maintien d'un risque accidentel marqué avec toujours de nombreuses plaques faciles à déclencher dans la neige récente, notamment en Haute-Tinée.",
+   "j2_texte": "Nombreuses instabilités encore facilement déclenchables et parfois volumineuses en Haute Tinée, maintien d'un risque marqué. En Vésubie et Roya, peu d'évolution de la situation nivologique, risque faible ou limité.",
    "eviter": [
     "N",
     "NE",
@@ -2221,23 +2223,18 @@
     "NO"
    ],
    "tranches": [
+    "2",
     "3",
     "",
-    "",
-    ""
+    "E"
    ],
    "situations": [
     "Neige fraîche",
     "Neige soufflée"
    ],
-   "neige24": 28,
-   "neige72": 34,
+   "neige24": 10,
+   "neige72": 30,
    "neige": [
-    [
-     "2026-12-26",
-     0.0,
-     0.0
-    ],
     [
      "2026-12-27",
      0.0,
@@ -2265,41 +2262,46 @@
     ],
     [
      "2027-01-01",
-     15.0,
+     0.0,
      40.0
     ],
     [
      "2027-01-02",
-     1.0,
-     5.0
+     0.0,
+     20.0
+    ],
+    [
+     "2027-01-03",
+     0.0,
+     0.0
     ]
    ],
    "neige_alti": 1800.0,
-   "vent_jour": 45.0,
-   "vent_hier": 40.0,
-   "vent": 45.0,
+   "vent_jour": 55.0,
+   "vent_hier": 55.0,
+   "vent": 55.0,
    "vent_veille": true,
-   "iso": 2000.0,
-   "ciel": 0.5,
-   "vent_haut": 80.0,
+   "iso": 1500.0,
+   "ciel": 0.85,
+   "vent_haut": 70.0,
    "vent_haut_alti": 3000.0,
    "vent_alti": 2000.0,
-   "base": 45.0,
+   "base": 55.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/23.pdf?20270101160300",
+   "pdf": "pdf/23.pdf?20270102160500",
    "pdf_attendu": null,
    "matin": [
-    80.0,
-    40.0
+    2.0,
+    45.0
    ],
    "aprem": [
-    6.0,
-    40.0
+    0.0,
+    30.0
    ],
-   "resume": "Départs spontanés : nombreux départs spontanés pendant les chutes de neige, plus volumineux en Haute-Tinée.  \nDéclenchements skieurs : nombreuses plaques dans la neige fraiches ventée,, plus épaisses en Haute-Tinée.",
-   "stabilite": "NOMBREUX DÉPARTS SPONTANÉS PENDANT LES CHUTES DE NEIGE, PLUS VOLUMINEUX EN HAUTE TINÉE. \n\nDéparts spontanés : nombreux départs ponctuels pendant les chutes possibles en toutes orientations surtout en Haute-Tinée. Avalanches de taille petite à moyenne en général, pouvant être de grandes tailles en Haute-Tinée avec des cassures linéaires plus larges notamment dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nL'après-midi les départs spontanés se raréfient avec l'arrêt des précipitations, mais reste possibles en lien avec le transport par le vent de nord-ouest. \n\nDéclenchements provoqués :  nombreuses plaques instables en place dans la neige fraiche, possibles en toutes orientations, dès 1600/1700 m en Ubacs. Avalanches de taille petite à moyenne en général, pouvant être de grandes tailles en Haute-Tinée avec des cassures linéaires plus larges notamment dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nPlaques d'aspect friable difficiles à détecter en général, plus évidentes dans les zones d'accumulations proches des crêtes.",
-   "qualite": "Qualification de l'enneigement : déficitaire pour une fin décembre sur l'est du massif, devenant proche des normales en haute-Tinée avec les nouvelles chutes de neige.\nDonnées observées le 01/01 à 12h : 55 cm à Isola 2000 à 1900 m, 50 cm à la Nivôse de Millefonts à 2430 m.\n\nLimites de l'enneigement skiable : possible dès 1500 m en ubacs, voir plus bas en Haute-Tinée, mais restant sans sous couche en versant sud jusqu'à 1800/2000 m. \n\nÉtat de la neige de surface : 15 à 40 cm de neige fraiche d'est en ouest, reposant généralement sur un fond dure, excepté dans certaines combes nords abritées du vent ou la couche de neige meuble est plus importante. Neige fortement travaillé par le vent à proximité des crêtes ainsi que plus bas en vallée en Roya, où le manteau est très maigre.",
-   "meteo": "Faible chute de neige le matin notamment en Haute-Tinée, puis retour de belles éclaircies l'après-midi."
+   "resume": "Départs spontanés : seulement en Haute Tinée, de grande taille possible vers la Bonette.\nDéclenchements skieurs : instabilités dans la neige récente en Haute Tinée,  plus épaisses, réactives et volumineuses vers la Bonette",
+   "stabilite": "MANTEAU NEIGEUX ENCORE INSTABLE EN HAUTE TINÉE\n\nDéparts spontanés : En Tinée, plus fréquents et volumineux en allant vers l'amont de la vallée. Vers la Bonette, une grande avalanche (taille 3) est possible en cas de départ de plaque à vent en couloirs d'avalanches encore remplis de neige fraîche. Cette activité naturelle tend à diminuer l'après-midi avec le ralentissement du vent et la lente stabilisation de l'épaisse couche de fraîche mobilisable. Peu probables en Vésubie et Roya où il a très peu neigé. \n\nDéclenchements provoqués :  manteau neigeux instable en Haute Tinée, bien plus stabilisé sur le reste de la vallée, et davantage encore en Vésubie et Roya. Vers la Bonette, de nombreuses pentes sont concernées, plus particulièrement celles près des crêtes. Un seul pratiquant peut y déclencher une avalanche de taille moyenne à grande (taille 2 à 3). Le vent fort de nord-ouest favorise la formation de nombreuses structures de plaques (neige ventée sur neige fraîche) ; dans les orientations nord de haute altitude, une première avalanche mobilisant cette neige récente peut solliciter en cascade une couche fragile enfouie et engendrer une avalanche de taille 3. Sur le reste du massif, les instabilités sont plus localisées près des crêtes, plus minces et moins facilement déclenchables.",
+   "qualite": "Qualification de l'enneigement : déficitaire sur le massif, excepté vers la Bonette où il  est proche des normales voire excédentaire.  \nDonnées observées le 01/01 à 12h : 62 cm à Isola 2000 à 1900 m, 56 cm à la Nivôse de Millefonts à 2430 m.\n\nLimites de l'enneigement skiable : vers 1500 m en Haute Tinée, plutôt 1800/2000 m en Vésubie et Roya. \n\nÉtat de la neige de surface : neige ancienne dense et fortement durcie par le vent en Vésubie et Roya. Neige récente allant crescendo vers l'amont de la Tinée, jusqu'à 40/50 cm en altitude vers la Bonette, où cette neige est restée légère en forêts et dans les combes abritées du vent, plus souvent densifiée par le vent près des crêtes. La neige se tasse au soleil dans les adrets raides de moyenne altitude.",
+   "meteo": "Ensoleillé, très froid en altitude, isotherme -10°C à 2400 m, ressenti glacial avec le vent."
   }
  ],
  "veille": [
@@ -2702,6 +2704,307 @@
    "stabilite": "Nombreuses instabilités dans la neige fraîche.\n\nDéclenchements provoqués : \nNombreuses plaques friables dans la neige fraîche. Ces dernières sont très réactives, à toutes altitudes et en toutes orientations. On les retrouve un peu plus loin des crêtes, sous le vent d'W/SW. Principalement taille 2 (moyenne), rares 3 (grandes). Les instabilités sont présentes également en forêt et dans les secteurs peu venté. En effet, cette neige fraîche repose sur une couche de neige récente qui présente une fragilité temporaire assez marquée, donnant une propagation importante. Cassure de 50 cm. Le risque se maintient tout au long de la journée avec les chutes de neige en cours.\n\nDéparts spontanés :\nDurant les chutes de neige, des avalanches de neige fraîche sont possibles à toutes altitudes et en toutes orientations. Ces avalanches peuvent être de moyenne ou rarement grande taille (taille 2 et 3). Au fil des chutes de neige, la taille possible des avalanches augmente.",
    "qualite": "Enneigement :\nPour la saison, l’enneigement est conforme à la moyenne à toutes altitudes.\nOn peut chausser les skis dès 1000m, avec des sous-couches à partir de 1400m. Grosses corniches et congères. \n\nQualité de la neige ce samedi :\n* À toutes altitudes, on retrouve de la neige fraîche, avec 10/15 cm de neige fraîche dès 1000m, et 20/25 cm au-delà de 1500m.\n* Cette neige est ventée, et elle repose au-delà de 1400m sur 20 cm de neige froide et légère.\n* Avec le vent tempétueux, les crêtes et les sommets sont décapés.",
    "meteo": "Perturbé tout au long de la journée, avec des chutes de neige à basses altitudes (dès 800m). On attend 15 cm de neige en journée."
+  },
+  {
+   "code": 21,
+   "nom": "Ubaye",
+   "chaine": "as",
+   "jour": "2027-01-02",
+   "parution": "2027-01-01T16:03:00",
+   "risque": 4,
+   "risque_texte": "4 à toutes les altitudes",
+   "risque_j2": 4,
+   "j2_texte": "Maintien d'un risque accidentel fort avec toujours de nombreuses plaques épaisses faciles à déclencher dans la neige récente.",
+   "eviter": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+   ],
+   "tranches": [
+    "4",
+    "",
+    "",
+    ""
+   ],
+   "situations": [
+    "Neige fraîche"
+   ],
+   "neige24": 50,
+   "neige72": 68,
+   "neige": [
+    [
+     "2026-12-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-27",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-28",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-29",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-30",
+     10.0,
+     15.0
+    ],
+    [
+     "2026-12-31",
+     3.0,
+     7.0
+    ],
+    [
+     "2027-01-01",
+     40.0,
+     60.0
+    ],
+    [
+     "2027-01-02",
+     10.0,
+     15.0
+    ]
+   ],
+   "neige_alti": 1800.0,
+   "vent_jour": 50.0,
+   "vent_hier": 50.0,
+   "vent": 50.0,
+   "vent_veille": true,
+   "iso": 1400.0,
+   "ciel": 0.1,
+   "vent_haut": 75.0,
+   "vent_haut_alti": 3000.0,
+   "vent_alti": 2000.0,
+   "base": 50.0,
+   "base_alti": 2000.0,
+   "pdf": null,
+   "pdf_attendu": null,
+   "matin": [
+    63.0,
+    30.0
+   ],
+   "aprem": [
+    81.0,
+    50.0
+   ],
+   "resume": "Départs spontanés : nombreux départs volumineux le matin, se raréfiant l'après-midi mais restant possible avec le transport par le vent. \nDéclenchements skieurs : Nombreuses plaques épaisses dans la neige fraiches, possibles en toutes orientations.",
+   "stabilite": "FORTE CRUE AVALANCHEUSE EN MATINÉE AVEC DE NOMBREUX DÉPARTS VOLUMINEUX. \n\nDéparts spontanés : nombreux départs ponctuels pendant les chutes possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, même à basse altitude. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nDes routes ou infrastructures de montagne peuvent être touchés en altitude, notamment au sud du massif. \nL'après-midi les départs spontanés se raréfient avec l'arrêt des précipitations, mais reste possibles en lien avec le transport par le vent de nord-ouest. \n\nDéclenchements provoqués :  nombreuses plaques très instables en place dans l'épaisse couche de neige fraiche, possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, dès 1600/1700 m en Ubacs. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations.\nPlaques d'aspect friable difficiles à détecter en général, plus évidentes dans les zones d'accumulations proches des crêtes.",
+   "qualite": "Qualification de l'enneigement : devenant excédentaire à toutes altitude avec les importantes chutes de neige. \nDonnées observées le 01/01 à 12h : 109 cm à la Nivôse de Restefond à 2550 m, 44 cm en versant sud au-dessus de Larche à 2270 m.\n\nLimites de l'enneigement skiable : possible dès les fonds de vallées mais sans sous couche sous 1500/1600 m en versant nord, 1900/2000 m en sud.\n\nÉtat de la neige de surface : 50 à 80 cm de neige récente, reposant généralement sur un fond dur, excepté dans certaines combes nords abritées du vent ou la couche de neige meuble est encore plus importante. Neige fortement travaillé par le vent à proximité des crêtes.",
+   "meteo": "Chutes de neige encore soutenues le matin, s'atténuant à partir de la mi-journée avec le retour d'éclaircies."
+  },
+  {
+   "code": 22,
+   "nom": "Haut-Var Haut-Verdon",
+   "chaine": "as",
+   "jour": "2027-01-02",
+   "parution": "2027-01-01T16:03:00",
+   "risque": 4,
+   "risque_texte": "4 à toutes les altitudes",
+   "risque_j2": 4,
+   "j2_texte": "Maintien d'un risque accidentel fort avec toujours de nombreuses plaques épaisses faciles à déclencher dans la neige récente.",
+   "eviter": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+   ],
+   "tranches": [
+    "4",
+    "",
+    "",
+    ""
+   ],
+   "situations": [
+    "Neige fraîche"
+   ],
+   "neige24": 50,
+   "neige72": 69,
+   "neige": [
+    [
+     "2026-12-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-27",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-28",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-29",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-30",
+     10.0,
+     20.0
+    ],
+    [
+     "2026-12-31",
+     3.0,
+     5.0
+    ],
+    [
+     "2027-01-01",
+     30.0,
+     70.0
+    ],
+    [
+     "2027-01-02",
+     1.0,
+     20.0
+    ]
+   ],
+   "neige_alti": 1800.0,
+   "vent_jour": 50.0,
+   "vent_hier": 50.0,
+   "vent": 50.0,
+   "vent_veille": true,
+   "iso": 1700.0,
+   "ciel": 0.1,
+   "vent_haut": 85.0,
+   "vent_haut_alti": 3000.0,
+   "vent_alti": 2000.0,
+   "base": 60.0,
+   "base_alti": 2000.0,
+   "pdf": null,
+   "pdf_attendu": null,
+   "matin": [
+    63.0,
+    30.0
+   ],
+   "aprem": [
+    81.0,
+    50.0
+   ],
+   "resume": "Départs spontanés : nombreux départs volumineux le matin, se raréfiant l'après-midi mais restant possible avec le transport par le vent. \nDéclenchements skieurs : Nombreuses plaques épaisses dans la neige fraiches, possibles en toutes orientations.",
+   "stabilite": "FORTE CRUE AVALANCHEUSE EN MATINÉE AVEC DE NOMBREUX DÉPARTS VOLUMINEUX. \n\nDéparts spontanés : nombreux départs ponctuels pendant les chutes possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, même à basse altitude. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes sur le Haut-Verdon où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nDes routes ou infrastructures de montagne peuvent être touchés en altitude, sur le Haut-Verdon et autour d'Estenc. \nL'après-midi les départs spontanés se raréfient avec l'arrêt des précipitations, mais reste possibles en lien avec le transport par le vent de nord-ouest. \n\nDéclenchements provoqués :  nombreuses plaques très instables en place dans l'épaisse couche de neige fraiche, possibles en toutes orientations dans la pluparts des pentes supérieures à 30 degrés, dès 1600/1700 m en Ubacs. Avalanches de taille moyenne à grande en général, pouvant rarement être de très grandes tailles (taille 4) avec des cassures linéaires larges et épaisses dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations.\nPlaques d'aspect friable difficiles à détecter en général, plus évidentes dans les zones d'accumulations proches des crêtes.",
+   "qualite": "Qualification de l'enneigement : devenant excédentaire à toutes altitude avec les importantes chutes de neige.\nDonnées observées le 01/01 à 12h : vers 2000 m en fond de vallon, 82 cm dans le Haut-Verdon, 64 cm dans le Haut-Var.\n\nLimites de l'enneigement skiable : possible dès les fonds de vallées sur le Haut-Verdon, à partir de 1400/1500 m sur le Haut-Var, mais sans sous couche sous 1500/1600 m en versant nord, 1900/2000 m en sud.\n\nÉtat de la neige de surface : 30/60 cm de neige récente sur le Haut-Var et jusqu'à 70/90 cm dans le Haut-Verdon, reposant généralement sur un fond dur, excepté dans certaines combes nords abritées du vent ou la couche de neige meuble est encore  plus importante. Neige fortement travaillé par le vent à proximité des crêtes.",
+   "meteo": "Chutes de neige encore soutenues le matin, s'atténuant à partir de la mi-journée avec le retour d'éclaircies."
+  },
+  {
+   "code": 23,
+   "nom": "Mercantour",
+   "chaine": "as",
+   "jour": "2027-01-02",
+   "parution": "2027-01-01T16:03:00",
+   "risque": 3,
+   "risque_texte": "3 à toutes les altitudes",
+   "risque_j2": 3,
+   "j2_texte": "Maintien d'un risque accidentel marqué avec toujours de nombreuses plaques faciles à déclencher dans la neige récente, notamment en Haute-Tinée.",
+   "eviter": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+   ],
+   "tranches": [
+    "3",
+    "",
+    "",
+    ""
+   ],
+   "situations": [
+    "Neige fraîche",
+    "Neige soufflée"
+   ],
+   "neige24": 28,
+   "neige72": 34,
+   "neige": [
+    [
+     "2026-12-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-27",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-28",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-29",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-30",
+     3.0,
+     10.0
+    ],
+    [
+     "2026-12-31",
+     0.0,
+     0.0
+    ],
+    [
+     "2027-01-01",
+     15.0,
+     40.0
+    ],
+    [
+     "2027-01-02",
+     1.0,
+     5.0
+    ]
+   ],
+   "neige_alti": 1800.0,
+   "vent_jour": 45.0,
+   "vent_hier": 40.0,
+   "vent": 45.0,
+   "vent_veille": true,
+   "iso": 2000.0,
+   "ciel": 0.5,
+   "vent_haut": 80.0,
+   "vent_haut_alti": 3000.0,
+   "vent_alti": 2000.0,
+   "base": 45.0,
+   "base_alti": 2000.0,
+   "pdf": null,
+   "pdf_attendu": null,
+   "matin": [
+    80.0,
+    40.0
+   ],
+   "aprem": [
+    6.0,
+    40.0
+   ],
+   "resume": "Départs spontanés : nombreux départs spontanés pendant les chutes de neige, plus volumineux en Haute-Tinée.  \nDéclenchements skieurs : nombreuses plaques dans la neige fraiches ventée,, plus épaisses en Haute-Tinée.",
+   "stabilite": "NOMBREUX DÉPARTS SPONTANÉS PENDANT LES CHUTES DE NEIGE, PLUS VOLUMINEUX EN HAUTE TINÉE. \n\nDéparts spontanés : nombreux départs ponctuels pendant les chutes possibles en toutes orientations surtout en Haute-Tinée. Avalanches de taille petite à moyenne en général, pouvant être de grandes tailles en Haute-Tinée avec des cassures linéaires plus larges notamment dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nL'après-midi les départs spontanés se raréfient avec l'arrêt des précipitations, mais reste possibles en lien avec le transport par le vent de nord-ouest. \n\nDéclenchements provoqués :  nombreuses plaques instables en place dans la neige fraiche, possibles en toutes orientations, dès 1600/1700 m en Ubacs. Avalanches de taille petite à moyenne en général, pouvant être de grandes tailles en Haute-Tinée avec des cassures linéaires plus larges notamment dans les ubacs d'altitudes où l'on retrouve des couches fragiles persistantes enfouies en profondeur, ou à proximité de crêtes où se forme d'importantes accumulations. \nPlaques d'aspect friable difficiles à détecter en général, plus évidentes dans les zones d'accumulations proches des crêtes.",
+   "qualite": "Qualification de l'enneigement : déficitaire pour une fin décembre sur l'est du massif, devenant proche des normales en haute-Tinée avec les nouvelles chutes de neige.\nDonnées observées le 01/01 à 12h : 55 cm à Isola 2000 à 1900 m, 50 cm à la Nivôse de Millefonts à 2430 m.\n\nLimites de l'enneigement skiable : possible dès 1500 m en ubacs, voir plus bas en Haute-Tinée, mais restant sans sous couche en versant sud jusqu'à 1800/2000 m. \n\nÉtat de la neige de surface : 15 à 40 cm de neige fraiche d'est en ouest, reposant généralement sur un fond dure, excepté dans certaines combes nords abritées du vent ou la couche de neige meuble est plus importante. Neige fortement travaillé par le vent à proximité des crêtes ainsi que plus bas en vallée en Roya, où le manteau est très maigre.",
+   "meteo": "Faible chute de neige le matin notamment en Haute-Tinée, puis retour de belles éclaircies l'après-midi."
   }
  ],
  "histo": {
@@ -3802,6 +4105,13 @@
     50.0,
     50.0,
     1400.0
+   ],
+   "2027-01-03": [
+    4,
+    100.0,
+    60.0,
+    55.0,
+    900.0
    ]
   },
   "22": {
@@ -3853,6 +4163,13 @@
     50.0,
     50.0,
     1700.0
+   ],
+   "2027-01-03": [
+    4,
+    120.0,
+    55.0,
+    50.0,
+    1200.0
    ]
   },
   "23": {
@@ -3904,6 +4221,13 @@
     45.0,
     40.0,
     2000.0
+   ],
+   "2027-01-03": [
+    3,
+    55.0,
+    55.0,
+    55.0,
+    1500.0
    ]
   }
  }
