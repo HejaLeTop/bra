@@ -605,17 +605,18 @@
    "code": 7,
    "nom": "Chartreuse",
    "chaine": "an",
-   "jour": "2027-01-02",
-   "parution": "2027-01-01T15:57:00",
+   "jour": "2027-01-03",
+   "parution": "2027-01-02T16:26:00",
    "risque": 3,
    "risque_texte": "3 à toutes les altitudes",
    "risque_j2": 3,
-   "j2_texte": "Dimanche, la stabilisation du manteau n'aura pas encore commencé. Les giboulées de neige et le transport dû au vent de nord-ouest pourrait entraîner encore quelques départs spontanés. Les déclenchements de plaques dans les versants chargés resteront faciles.",
+   "j2_texte": "Lente stabilisation, retardée même à basse altitude, en raison de l'épisode de froid attendu lundi et mardi.",
    "eviter": [
     "N",
     "NE",
     "E",
     "SE",
+    "S",
     "NO"
    ],
    "tranches": [
@@ -628,14 +629,9 @@
     "Neige fraîche",
     "Neige soufflée"
    ],
-   "neige24": 25,
-   "neige72": 48,
+   "neige24": 20,
+   "neige72": 52,
    "neige": [
-    [
-     "2026-12-26",
-     0.0,
-     0.0
-    ],
     [
      "2026-12-27",
      1.0,
@@ -668,35 +664,40 @@
     ],
     [
      "2027-01-02",
-     10.0,
-     15.0
+     15.0,
+     25.0
+    ],
+    [
+     "2027-01-03",
+     1.0,
+     3.0
     ]
    ],
    "neige_alti": 1800.0,
-   "vent_jour": 55.0,
-   "vent_hier": 75.0,
-   "vent": 75.0,
+   "vent_jour": 30.0,
+   "vent_hier": 70.0,
+   "vent": 70.0,
    "vent_veille": true,
-   "iso": 1600.0,
+   "iso": 800.0,
    "ciel": 0.2,
-   "vent_haut": 95.0,
+   "vent_haut": 90.0,
    "vent_haut_alti": 2000.0,
    "vent_alti": 1500.0,
-   "base": 40.0,
+   "base": 60.0,
    "base_alti": 1500.0,
-   "pdf": "pdf/7.pdf?20270101155700",
+   "pdf": "pdf/7.pdf?20270102162600",
    "pdf_attendu": null,
    "matin": [
-    61.0,
+    77.0,
     25.0
    ],
    "aprem": [
-    80.0,
-    30.0
+    77.0,
+    20.0
    ],
-   "resume": "Départs spontanés : Recrudescence d'avalanches de poudreuse de la soirée de vendredi à la mi-journée de samedi.\nDéclenchements skieurs : Nombreuses plaques en formation.",
-   "stabilite": "Manteau neigeux de plus en plus instable.\n\nImportantes chutes de neige en cours (on attend 30/40 cm d'ici samedi soir), accompagnées d'un vent violent de sud-ouest à ouest jusqu'en fin de nuit prochaine.\n\nDéclenchements provoqués : le vent violent déplace la neige meuble précédemment en place ainsi que les chutes actuellement en cours, créant de grosses accumulations. Samedi, toutes les pentes ainsi chargées seront sensibles au passage d'un skieur, avec potentiellement des cassures épaisses. La neige qui tombera samedi sera moins ventée et empêchera parfois de détecter les zones les plus toxiques.\n\nDéparts spontanés :  Avec l'épaississement de la couche de neige fraîche au fil des heures,, les départs spontanés de neige poudreuse vont gagner en fréquence et en volume. C'est en milieu de nuit prochaine que les premières grandes avalanches pourront se produire naturellement. Le risque se maintiendra jusqu'à samedi matin avant de décroître sensiblement vers la mi-journée.",
-   "qualite": "Qualification de l'enneigement :  L'enneigement est faible à basse altitude et à peine correct au dessus de 1800 m, mais il va nettement s'améliorer avec les chutes en cours.\nLimites skiables : les chutes de neige vont permettre de chausser les skis vers 1200 m environ.\nQualité de la neige : neige poudreuse dans les combes abritées ou fortement travaillée par le vent dans les zones exposées au vent d'ouest à sud-ouest. Corniches en formation.",
+   "resume": "Départs spontanés : De moins en moins fréquents.\nDéclenchements skieurs : Nombreuses plaques de neige plus ou moins soufflée.",
+   "stabilite": "Neige fraîche ventée mal stabilisée.\n\nLa neige récente (40/50 cm) est encore mal stabilisée dans de nombreuses pentes.\n\nDéclenchements provoqués : Le vent violent d'ouest à sud-ouest a formé de grosses accumulations qui peuvent partir facilement au passage d'un skieur. Des plaques plus fines mais tout aussi réactives vont se former dans la nuit sous l'effet du vent de nord-ouest. La rupture d'une de ces plaques pourraient faire céder le manteau plus en profondeur, entraînant alors de gros volumes de neige.\n\nDéparts spontanés :  Activité en très nette baisse dans les prochaines heures, mais un départ volumineux reste encore possible ponctuellement dans une zone raide chargée par le vent.",
+   "qualite": "Qualification de l'enneigement :  L'enneigement s'est nettement amélioré grâce aux chutes de neige des dernières 24 heures.\nLimites skiables : on peut chausser les skis vers 1000/1200 m environ, mais sans véritable sous couche en dessous de 1500/1700 m.\nQualité de la neige : neige poudreuse dans les combes abritées ou fortement travaillée par le vent dans les zones exposées au vent de sud-ouest à nord-ouest. Corniches en place.",
    "meteo": ""
   },
   {
@@ -1607,12 +1608,12 @@
    "code": 17,
    "nom": "Queyras",
    "chaine": "as",
-   "jour": "2027-01-02",
-   "parution": "2027-01-02T08:59:00",
-   "risque": 5,
-   "risque_texte": "5 puis 4 à toutes les altitudes",
-   "risque_j2": 5,
-   "j2_texte": "Maintien d'un risque fort. Présence de nombreuses instabilités en toute orientation et très facilement déclenchables.",
+   "jour": "2027-01-03",
+   "parution": "2027-01-02T16:25:00",
+   "risque": 4,
+   "risque_texte": "4 à toutes les altitudes",
+   "risque_j2": 4,
+   "j2_texte": "Le manteau neigeux ne se stabilise que très lentement avec le temps froid, d'autant plus que le vent de nord se renforce à nouveau en cours de journée et crée de nouvelles plaques. Risque marqué à fort.",
    "eviter": [
     "N",
     "NE",
@@ -1624,22 +1625,18 @@
     "NO"
    ],
    "tranches": [
-    "5",
+    "4",
     "",
     "",
     ""
    ],
    "situations": [
-    "Neige fraîche"
+    "Neige fraîche",
+    "Neige soufflée"
    ],
-   "neige24": 45,
-   "neige72": 67,
+   "neige24": 10,
+   "neige72": 71,
    "neige": [
-    [
-     "2026-12-26",
-     0.0,
-     0.0
-    ],
     [
      "2026-12-27",
      0.0,
@@ -1667,41 +1664,46 @@
     ],
     [
      "2027-01-01",
-     30.0,
+     40.0,
      60.0
     ],
     [
      "2027-01-02",
-     10.0,
-     20.0
+     5.0,
+     15.0
+    ],
+    [
+     "2027-01-03",
+     0.0,
+     0.0
     ]
    ],
    "neige_alti": 1800.0,
-   "vent_jour": 45.0,
+   "vent_jour": 40.0,
    "vent_hier": 65.0,
    "vent": 65.0,
    "vent_veille": true,
-   "iso": 1600.0,
-   "ciel": 0.1,
-   "vent_haut": 105.0,
+   "iso": 900.0,
+   "ciel": 1.0,
+   "vent_haut": 95.0,
    "vent_haut_alti": 3000.0,
    "vent_alti": 2000.0,
-   "base": 50.0,
+   "base": 100.0,
    "base_alti": 2000.0,
-   "pdf": "pdf/17.pdf?20270102085900",
+   "pdf": "pdf/17.pdf?20270102162500",
    "pdf_attendu": null,
    "matin": [
-    63.0,
+    1.0,
     35.0
    ],
    "aprem": [
-    61.0,
-    40.0
+    1.0,
+    35.0
    ],
-   "resume": "Départs spontanés : avalanches de grande à très grande taille ce samedi jusqu'en milieu d'après-midi, surtout sur l'ouest du massif.\nDéclenchements skieurs : nombreuses instabilités très facilement déclenchables dans la neige fraîche et très épaisses.",
-   "stabilite": "MANTEAU NEIGEUX TRÈS INSTABLE – RISQUE DE CRUE AVALANCHEUSE CE SAMEDI JUSQU'EN MILIEU D'APRES-MIDI SUR L'OUEST DU MASSIF\n\nDéparts spontanés : instabilité du manteau neigeux généralisée ce samedi matin sur l'ouest du massif essentiellement. Avalanches de neige fraiche nombreuses jusqu'en milieu d'après-midi de samedi, même sur des talus peu raides. Départs ponctuels ou linéaires emportant l'épaisse couche de neige récente. Grandes à très grandes avalanches attendues (taille 3 à 4) pouvant toucher les routes exposées et les infrastructures de montagne. L'activité naturelle diminue progressivement en fin d'après-midi de samedi, mais le risque de départ volumineux plus isolé persiste ensuite, notamment dans les zones où le transport par le vent est efficace.\n\nDéclenchements provoqués : de très nombreuses instabilités sont en place formées par les abondantes chutes de neige. Elles sont présentes en toute orientation, très facilement déclenchables par un seul pratiquant, volumineuses, mais difficiles à détecter car dans la neige fraîche. Elles peuvent être localement durcies par le vent, notamment à proximité des crêtes et ruptures de pente. Elles génèrent des avalanches de taille moyenne à grande (taille 2 à 3), voire très grande (taille 4) dans les fortes accumulations en altitude (jusqu’à 50/70 cm de neige fraîche) ou dans le cas de la sollicitation d'une couche fragile plus profondément enfouie présente dans les orientations ouest, nord et est.",
-   "qualite": "Qualification de l'enneigement : enneigement s'améliorant nettement avec les fortes chutes de neige de ce début d'année. Il devient excédentaire à toute altitude, et même largement excédentaire à haute altitude. \nDonnées observées : 98 cm en versant nord du col Izoard à 2300 m, 55 cm à 2700 m dans le secteur de la Blanche au-dessus de St Véran, 37 cm à Brunissard.\n\nLimite de l'enneigement skiable : en vallées avec les fortes chutes de neige. \n\nÉtat de la neige de surface : samedi matin, couche de neige fraîche significative jusqu'en vallées avec souvent 30/50 cm, localement 50/70 cm en montagne. Neige souvent légère en vallées et dans les secteurs abrités du vent, plus dense sur les crêtes et sommets exposés au vent.",
-   "meteo": "Fortes chutes de neige la nuit et en matinée, s'atténuant à la mi-journée. Averses l'après-midi. Cumuls importants en montagne : 50/80 cm."
+   "resume": "Départs spontanés : en plaques parfois volumineuses, suite au transport de neige par le vent.\nDéclenchements skieurs : nombreuses plaques volumineuses faciles à déclencher dans la neige récente.",
+   "stabilite": "MANTEAU NEIGEUX TRÈS INSTABLE\n\nDéclenchements provoqués : l'instabilité du manteau neigeux reste forte, avec la présence de nombreuses plaques parfois volumineuses dans l'importante couche de neige récente. Le passage d'un seul skieur peut suffire à faire céder ces plaques et provoquer des avalanches moyennes à grandes (taille 2 à 3), avec des cassures larges. Ces instabilités sont entretenues par le vent de nord-ouest à nord qui favorise un important transport de neige en altitude. Facteur aggravant : dans les ubacs, quelques cassures plus épaisses sont ponctuellement envisageables, suite à la présence de couches fragiles persistantes enfouies dans le manteau neigeux. Les avalanches sont alors de grande taille (taille 3). Observables : pas systématiques, mais présence possible de fissures sous les skis, de woumfs, d'importantes accumulations par le vent.\n\nDéparts spontanés : quelques départs de plaques possibles toute la journée, suite au transport par le vent. Avalanches moyennes à grandes (taille 2 à 3), une rare très grande (taille 4) non exclue.\nDans les falaises / barres rocheuses bien ensoleillées, quelques départs superficiels de neige récente qui peuvent prendre un peu de volume sur leur parcours. Le temps très froid limite cependant l'activité.",
+   "qualite": "Qualification de l'enneigement : enneigement excédentaire à toute altitude, suite à l'épisode neigeux remarquable des 1er et 2 janvier.\nDonnées observées : 126 cm de hauteur totale de neige en versant nord du col Izoard à 2300 m, 96 cm à 2700 m dans le secteur de la Blanche au-dessus de St Véran, 98 cm à Brunissard.\n\nLimite de l'enneigement skiable : on peut chausser les skis dès le fond des vallées, dans l'épaisse couche de neige récente.\n\nÉtat de la neige de surface : l'importante couche de neige fraîche (50/70 cm jusqu'en vallées, 60/80 cm en altitude) reste froide et légère dans les zones abritées comme les forêts, mais elle est déjà densifiée ou cartonnée par le vent dans les secteurs exposés à plus haute altitude. Très grosses accumulations.",
+   "meteo": "Retour d'un temps ensoleillé, quelques nuages résiduels. Températures hivernales ; sensation de froid renforcée par le vent. Températures maximales : -7/-6 °C à 2000 m."
   },
   {
    "code": 18,
@@ -2712,6 +2714,104 @@
    "meteo": "Perturbé tout au long de la journée, avec des chutes de neige à basses altitudes (dès 800m). On attend 15 cm de neige en journée."
   },
   {
+   "code": 7,
+   "nom": "Chartreuse",
+   "chaine": "an",
+   "jour": "2027-01-02",
+   "parution": "2027-01-01T15:57:00",
+   "risque": 3,
+   "risque_texte": "3 à toutes les altitudes",
+   "risque_j2": 3,
+   "j2_texte": "Dimanche, la stabilisation du manteau n'aura pas encore commencé. Les giboulées de neige et le transport dû au vent de nord-ouest pourrait entraîner encore quelques départs spontanés. Les déclenchements de plaques dans les versants chargés resteront faciles.",
+   "eviter": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "NO"
+   ],
+   "tranches": [
+    "3",
+    "",
+    "",
+    ""
+   ],
+   "situations": [
+    "Neige fraîche",
+    "Neige soufflée"
+   ],
+   "neige24": 25,
+   "neige72": 48,
+   "neige": [
+    [
+     "2026-12-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-27",
+     1.0,
+     5.0
+    ],
+    [
+     "2026-12-28",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-29",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-30",
+     10.0,
+     20.0
+    ],
+    [
+     "2026-12-31",
+     5.0,
+     10.0
+    ],
+    [
+     "2027-01-01",
+     20.0,
+     30.0
+    ],
+    [
+     "2027-01-02",
+     10.0,
+     15.0
+    ]
+   ],
+   "neige_alti": 1800.0,
+   "vent_jour": 55.0,
+   "vent_hier": 75.0,
+   "vent": 75.0,
+   "vent_veille": true,
+   "iso": 1600.0,
+   "ciel": 0.2,
+   "vent_haut": 95.0,
+   "vent_haut_alti": 2000.0,
+   "vent_alti": 1500.0,
+   "base": 40.0,
+   "base_alti": 1500.0,
+   "pdf": null,
+   "pdf_attendu": null,
+   "matin": [
+    61.0,
+    25.0
+   ],
+   "aprem": [
+    80.0,
+    30.0
+   ],
+   "resume": "Départs spontanés : Recrudescence d'avalanches de poudreuse de la soirée de vendredi à la mi-journée de samedi.\nDéclenchements skieurs : Nombreuses plaques en formation.",
+   "stabilite": "Manteau neigeux de plus en plus instable.\n\nImportantes chutes de neige en cours (on attend 30/40 cm d'ici samedi soir), accompagnées d'un vent violent de sud-ouest à ouest jusqu'en fin de nuit prochaine.\n\nDéclenchements provoqués : le vent violent déplace la neige meuble précédemment en place ainsi que les chutes actuellement en cours, créant de grosses accumulations. Samedi, toutes les pentes ainsi chargées seront sensibles au passage d'un skieur, avec potentiellement des cassures épaisses. La neige qui tombera samedi sera moins ventée et empêchera parfois de détecter les zones les plus toxiques.\n\nDéparts spontanés :  Avec l'épaississement de la couche de neige fraîche au fil des heures,, les départs spontanés de neige poudreuse vont gagner en fréquence et en volume. C'est en milieu de nuit prochaine que les premières grandes avalanches pourront se produire naturellement. Le risque se maintiendra jusqu'à samedi matin avant de décroître sensiblement vers la mi-journée.",
+   "qualite": "Qualification de l'enneigement :  L'enneigement est faible à basse altitude et à peine correct au dessus de 1800 m, mais il va nettement s'améliorer avec les chutes en cours.\nLimites skiables : les chutes de neige vont permettre de chausser les skis vers 1200 m environ.\nQualité de la neige : neige poudreuse dans les combes abritées ou fortement travaillée par le vent dans les zones exposées au vent d'ouest à sud-ouest. Corniches en formation.",
+   "meteo": ""
+  },
+  {
    "code": 8,
    "nom": "Belledonne",
    "chaine": "an",
@@ -3311,6 +3411,106 @@
    "stabilite": "MANTEAU NEIGEUX TRÈS INSTABLE – RISQUE DE CRUE AVALANCHEUSE CE SAMEDI JUSQU'EN MILIEU D'APRES-MIDI\n\nDéparts spontanés : instabilité du manteau neigeux généralisée ce samedi matin. Avalanches de neige fraiche nombreuses jusqu'en milieu d'après-midi de samedi, même sur des talus peu raides. Départs ponctuels ou linéaires emportant l'épaisse couche de neige récente. Grandes à très grandes avalanches attendues (taille 3 à 4) pouvant toucher les routes exposées et les infrastructures de montagne. L'activité naturelle diminue progressivement en fin d'après-midi de samedi, mais le risque de départ volumineux plus isolé persiste ensuite, notamment dans les zones où le transport par le vent est efficace.\n\nDéclenchements provoqués : de très nombreuses instabilités sont en place formées par les abondantes chutes de neige. Elles sont présentes en toute orientation, très facilement déclenchables par un seul pratiquant, volumineuses, mais difficiles à détecter car dans la neige fraîche. Elles peuvent être localement durcies par le vent, notamment à proximité des crêtes et ruptures de pente. Elles génèrent des avalanches de taille moyenne à grande (taille 2 à 3), voire très grande (taille 4) dans les fortes accumulations en altitude (jusqu’à 80 cm à 1 m de neige fraîche) ou dans le cas de la sollicitation d'une couche fragile plus profondément enfouie présente dans les orientations ouest, nord et est.",
    "qualite": "Qualification de l'enneigement :  enneigement s'améliorant nettement avec les fortes chutes de neige de ce début d'année. Il devient excédentaire à toute altitude, et même largement excédentaire à haute altitude. \nDonnées observées : 218 cm à la Nivôse des Écrins à 2970 m, 125 cm de neige totale au Pré de Mme Carle à 1900 m. \n\nLimite de l'enneigement skiable : en vallées avec les fortes chutes de neige. \n\nÉtat de la neige de surface : samedi matin, couche de neige fraîche significative jusqu'en vallées avec souvent 40/60 cm, localement 80 cm à 1 m en montagne au coeur des Écrins. Neige souvent légère en vallées et dans les secteurs abrités du vent, plus dense sur les crêtes et sommets exposés au vent.",
    "meteo": "Fortes chutes de neige la nuit et en matinée, s'atténuant à la mi-journée. Averses l'après-midi. Cumuls importants en montagne : 1m à 1m30."
+  },
+  {
+   "code": 17,
+   "nom": "Queyras",
+   "chaine": "as",
+   "jour": "2027-01-02",
+   "parution": "2027-01-02T08:59:00",
+   "risque": 5,
+   "risque_texte": "5 puis 4 à toutes les altitudes",
+   "risque_j2": 5,
+   "j2_texte": "Maintien d'un risque fort. Présence de nombreuses instabilités en toute orientation et très facilement déclenchables.",
+   "eviter": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+   ],
+   "tranches": [
+    "5",
+    "",
+    "",
+    ""
+   ],
+   "situations": [
+    "Neige fraîche"
+   ],
+   "neige24": 45,
+   "neige72": 67,
+   "neige": [
+    [
+     "2026-12-26",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-27",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-28",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-29",
+     0.0,
+     0.0
+    ],
+    [
+     "2026-12-30",
+     7.0,
+     15.0
+    ],
+    [
+     "2026-12-31",
+     7.0,
+     15.0
+    ],
+    [
+     "2027-01-01",
+     30.0,
+     60.0
+    ],
+    [
+     "2027-01-02",
+     10.0,
+     20.0
+    ]
+   ],
+   "neige_alti": 1800.0,
+   "vent_jour": 45.0,
+   "vent_hier": 65.0,
+   "vent": 65.0,
+   "vent_veille": true,
+   "iso": 1600.0,
+   "ciel": 0.1,
+   "vent_haut": 105.0,
+   "vent_haut_alti": 3000.0,
+   "vent_alti": 2000.0,
+   "base": 50.0,
+   "base_alti": 2000.0,
+   "pdf": null,
+   "pdf_attendu": null,
+   "matin": [
+    63.0,
+    35.0
+   ],
+   "aprem": [
+    61.0,
+    40.0
+   ],
+   "resume": "Départs spontanés : avalanches de grande à très grande taille ce samedi jusqu'en milieu d'après-midi, surtout sur l'ouest du massif.\nDéclenchements skieurs : nombreuses instabilités très facilement déclenchables dans la neige fraîche et très épaisses.",
+   "stabilite": "MANTEAU NEIGEUX TRÈS INSTABLE – RISQUE DE CRUE AVALANCHEUSE CE SAMEDI JUSQU'EN MILIEU D'APRES-MIDI SUR L'OUEST DU MASSIF\n\nDéparts spontanés : instabilité du manteau neigeux généralisée ce samedi matin sur l'ouest du massif essentiellement. Avalanches de neige fraiche nombreuses jusqu'en milieu d'après-midi de samedi, même sur des talus peu raides. Départs ponctuels ou linéaires emportant l'épaisse couche de neige récente. Grandes à très grandes avalanches attendues (taille 3 à 4) pouvant toucher les routes exposées et les infrastructures de montagne. L'activité naturelle diminue progressivement en fin d'après-midi de samedi, mais le risque de départ volumineux plus isolé persiste ensuite, notamment dans les zones où le transport par le vent est efficace.\n\nDéclenchements provoqués : de très nombreuses instabilités sont en place formées par les abondantes chutes de neige. Elles sont présentes en toute orientation, très facilement déclenchables par un seul pratiquant, volumineuses, mais difficiles à détecter car dans la neige fraîche. Elles peuvent être localement durcies par le vent, notamment à proximité des crêtes et ruptures de pente. Elles génèrent des avalanches de taille moyenne à grande (taille 2 à 3), voire très grande (taille 4) dans les fortes accumulations en altitude (jusqu’à 50/70 cm de neige fraîche) ou dans le cas de la sollicitation d'une couche fragile plus profondément enfouie présente dans les orientations ouest, nord et est.",
+   "qualite": "Qualification de l'enneigement : enneigement s'améliorant nettement avec les fortes chutes de neige de ce début d'année. Il devient excédentaire à toute altitude, et même largement excédentaire à haute altitude. \nDonnées observées : 98 cm en versant nord du col Izoard à 2300 m, 55 cm à 2700 m dans le secteur de la Blanche au-dessus de St Véran, 37 cm à Brunissard.\n\nLimite de l'enneigement skiable : en vallées avec les fortes chutes de neige. \n\nÉtat de la neige de surface : samedi matin, couche de neige fraîche significative jusqu'en vallées avec souvent 30/50 cm, localement 50/70 cm en montagne. Neige souvent légère en vallées et dans les secteurs abrités du vent, plus dense sur les crêtes et sommets exposés au vent.",
+   "meteo": "Fortes chutes de neige la nuit et en matinée, s'atténuant à la mi-journée. Averses l'après-midi. Cumuls importants en montagne : 50/80 cm."
   },
   {
    "code": 18,
@@ -4298,6 +4498,13 @@
     55.0,
     75.0,
     1600.0
+   ],
+   "2027-01-03": [
+    3,
+    60.0,
+    30.0,
+    70.0,
+    800.0
    ]
   },
   "8": {
@@ -4850,6 +5057,13 @@
     45.0,
     65.0,
     1600.0
+   ],
+   "2027-01-03": [
+    4,
+    100.0,
+    40.0,
+    65.0,
+    900.0
    ]
   },
   "18": {
